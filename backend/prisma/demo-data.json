@@ -1,0 +1,4073 @@
+{
+  "generatedAt": "2026-12-27T06:51:10.110Z",
+  "titles": [
+    {
+      "id": "t-01",
+      "slug": "tehran-noir",
+      "title": "تهران، نیمه‌شب",
+      "originalTitle": "Tehran Noir",
+      "type": "movie",
+      "description": "در تهرانِ بی‌خواب، یک بازپرس بازنشسته برای یافتن دختر گم‌شده‌اش وارد شبکه‌ای از رازهای خانوادگی می‌شود؛ شهری که هیچ‌کس تمام حقیقت را نمی‌گوید.",
+      "shortDescription": "یک معمای شهری در دل شب‌های تهران.",
+      "poster": "/images/posters/poster-01.svg",
+      "backdrop": "/images/backdrops/backdrop-01.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-01-05",
+      "releaseYear": 2025,
+      "runtime": 124,
+      "ageRating": "+15",
+      "rating": 8.7,
+      "genres": [
+        "g-crime",
+        "g-thriller",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-award"
+      ],
+      "cast": [
+        "امیرحسین رستمی",
+        "هستی مهدوی",
+        "کامران اکبری"
+      ],
+      "director": "آرش صفایی",
+      "creators": [
+        "آرش صفایی"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": true,
+      "exclusive": true,
+      "trendingScore": 98,
+      "popularity": 120,
+      "views": 3240000,
+      "watchHours": 111600,
+      "createdAt": "2025-01-06T10:00:00.000Z",
+      "seoTitle": "تهران، نیمه‌شب | تماشای آنلاین در پرده",
+      "seoDescription": "یک معمای شهری در دل شب‌های تهران."
+    },
+    {
+      "id": "t-02",
+      "slug": "the-last-frame",
+      "title": "آخرین فریم",
+      "originalTitle": "The Last Frame",
+      "type": "movie",
+      "description": "تدوینگر یک فیلم ناتمام، در قاب‌های باقی‌مانده نشانه‌هایی از یک حقیقت پنهان پیدا می‌کند و تصمیم می‌گیرد آخرین صحنه را خودش بسازد.",
+      "shortDescription": "هر قاب، تکه‌ای از یک راز است.",
+      "poster": "/images/posters/poster-02.svg",
+      "backdrop": "/images/backdrops/backdrop-02.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-02-06",
+      "releaseYear": 2024,
+      "runtime": 118,
+      "ageRating": "+12",
+      "rating": 8.4,
+      "genres": [
+        "g-drama",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-award"
+      ],
+      "cast": [
+        "نگار افشاری",
+        "بهرام کیانی",
+        "سارا نیک‌پور"
+      ],
+      "director": "مریم توکلی",
+      "creators": [
+        "مریم توکلی"
+      ],
+      "productionCompany": "نورفیلم",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 88,
+      "popularity": 113,
+      "views": 2150000,
+      "watchHours": 70472,
+      "createdAt": "2024-02-07T10:00:00.000Z",
+      "seoTitle": "آخرین فریم | تماشای آنلاین در پرده",
+      "seoDescription": "هر قاب، تکه‌ای از یک راز است."
+    },
+    {
+      "id": "t-03",
+      "slug": "orbit-9",
+      "title": "مدار ۹",
+      "originalTitle": "Orbit 9",
+      "type": "movie",
+      "description": "خدمه ایستگاه تحقیقاتی مدار ۹ پس از دریافت سیگنالی ناشناخته متوجه می‌شوند مأموریتشان از ابتدا چیز دیگری بوده است.",
+      "shortDescription": "در فاصله ۴۰۰ کیلومتری زمین، هیچ‌کس تنها نیست.",
+      "poster": "/images/posters/poster-03.svg",
+      "backdrop": "/images/backdrops/backdrop-03.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2026-03-07",
+      "releaseYear": 2026,
+      "runtime": 132,
+      "ageRating": "+15",
+      "rating": 8.9,
+      "genres": [
+        "g-scifi",
+        "g-action"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-award"
+      ],
+      "cast": [
+        "سهیل آذری",
+        "لیلا فرهمند",
+        "آرمان قاسمی"
+      ],
+      "director": "پویا راد",
+      "creators": [
+        "پویا راد"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": true,
+      "exclusive": true,
+      "trendingScore": 96,
+      "popularity": 121,
+      "views": 4120000,
+      "watchHours": 151067,
+      "createdAt": "2026-03-08T10:00:00.000Z",
+      "seoTitle": "مدار ۹ | تماشای آنلاین در پرده",
+      "seoDescription": "در فاصله ۴۰۰ کیلومتری زمین، هیچ‌کس تنها نیست."
+    },
+    {
+      "id": "t-04",
+      "slug": "silent-tide",
+      "title": "جزر و مد خاموش",
+      "originalTitle": "Silent Tide",
+      "type": "movie",
+      "description": "دو غریبه در یک شهر ساحلی کوچک، درست پیش از طوفانی بزرگ، فرصتی برای بازسازی زندگی‌های شکسته‌شان پیدا می‌کنند.",
+      "shortDescription": "آرامش، پیش از طوفان.",
+      "poster": "/images/posters/poster-04.svg",
+      "backdrop": "/images/backdrops/backdrop-04.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2023-04-08",
+      "releaseYear": 2023,
+      "runtime": 109,
+      "ageRating": "+12",
+      "rating": 8.1,
+      "genres": [
+        "g-drama",
+        "g-romance"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-award"
+      ],
+      "cast": [
+        "مهتاب رضایی",
+        "حامد شریفی",
+        "آیدا کریمی"
+      ],
+      "director": "نازنین بهرامی",
+      "creators": [
+        "نازنین بهرامی"
+      ],
+      "productionCompany": "موج نو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 76,
+      "popularity": 106,
+      "views": 1480000,
+      "watchHours": 44811,
+      "createdAt": "2023-04-09T10:00:00.000Z",
+      "seoTitle": "جزر و مد خاموش | تماشای آنلاین در پرده",
+      "seoDescription": "آرامش، پیش از طوفان."
+    },
+    {
+      "id": "t-05",
+      "slug": "kaveh",
+      "title": "کاوه",
+      "originalTitle": "Kaveh",
+      "type": "movie",
+      "description": "روایت حماسی یک آهنگر جوان در روزگاری که امپراتوری‌ها فرو می‌ریزند و افسانه‌ها از دل خاکستر متولد می‌شوند.",
+      "shortDescription": "حماسه‌ای که با یک شمشیر آغاز شد.",
+      "poster": "/images/posters/poster-05.svg",
+      "backdrop": "/images/backdrops/backdrop-05.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-05-09",
+      "releaseYear": 2025,
+      "runtime": 141,
+      "ageRating": "+15",
+      "rating": 8.8,
+      "genres": [
+        "g-history",
+        "g-action",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-award"
+      ],
+      "cast": [
+        "داریوش مهرآیین",
+        "پریسا وفایی",
+        "فرهاد نادری"
+      ],
+      "director": "سینا ملکی",
+      "creators": [
+        "سینا ملکی"
+      ],
+      "productionCompany": "آفرینش",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": true,
+      "exclusive": true,
+      "trendingScore": 94,
+      "popularity": 119,
+      "views": 3860000,
+      "watchHours": 151183,
+      "createdAt": "2025-05-10T10:00:00.000Z",
+      "seoTitle": "کاوه | تماشای آنلاین در پرده",
+      "seoDescription": "حماسه‌ای که با یک شمشیر آغاز شد."
+    },
+    {
+      "id": "t-06",
+      "slug": "midnight-line",
+      "title": "خط نیمه‌شب",
+      "originalTitle": "Midnight Line",
+      "type": "movie",
+      "description": "راننده آخرین متروی شب، مسافری را می‌بیند که سال‌ها پیش ناپدید شده بود. حالا هر ایستگاه او را به گذشته‌ای دورتر می‌برد.",
+      "shortDescription": "آخرین ایستگاه، آغاز ماجراست.",
+      "poster": "/images/posters/poster-06.svg",
+      "backdrop": "/images/backdrops/backdrop-06.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-06-10",
+      "releaseYear": 2024,
+      "runtime": 105,
+      "ageRating": "+15",
+      "rating": 8.2,
+      "genres": [
+        "g-thriller",
+        "g-crime"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-award"
+      ],
+      "cast": [
+        "رضا شفق",
+        "مینا پناهی",
+        "سام درخشان"
+      ],
+      "director": "آرش صفایی",
+      "creators": [
+        "آرش صفایی"
+      ],
+      "productionCompany": "نورفیلم",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 84,
+      "popularity": 110,
+      "views": 1920000,
+      "watchHours": 56000,
+      "createdAt": "2024-06-11T10:00:00.000Z",
+      "seoTitle": "خط نیمه‌شب | تماشای آنلاین در پرده",
+      "seoDescription": "آخرین ایستگاه، آغاز ماجراست."
+    },
+    {
+      "id": "t-07",
+      "slug": "the-glass-city",
+      "title": "شهر شیشه‌ای",
+      "originalTitle": "The Glass City",
+      "type": "movie",
+      "description": "در شهری که همه چیز شفاف است، یک معمار متوجه می‌شود دیوارهای نامرئی زندگی‌اش را کسی دیگر طراحی کرده است.",
+      "shortDescription": "هیچ رازی در شهر شیشه‌ای پنهان نمی‌ماند.",
+      "poster": "/images/posters/poster-07.svg",
+      "backdrop": "/images/backdrops/backdrop-07.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-07-11",
+      "releaseYear": 2025,
+      "runtime": 116,
+      "ageRating": "+12",
+      "rating": 8.5,
+      "genres": [
+        "g-scifi",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-award"
+      ],
+      "cast": [
+        "الناز راد",
+        "امید ملکی",
+        "شیرین آذر"
+      ],
+      "director": "پویا راد",
+      "creators": [
+        "پویا راد"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 90,
+      "popularity": 115,
+      "views": 2680000,
+      "watchHours": 86356,
+      "createdAt": "2025-07-12T10:00:00.000Z",
+      "seoTitle": "شهر شیشه‌ای | تماشای آنلاین در پرده",
+      "seoDescription": "هیچ رازی در شهر شیشه‌ای پنهان نمی‌ماند."
+    },
+    {
+      "id": "t-08",
+      "slug": "beyond-dune",
+      "title": "آن‌سوی تپه‌ها",
+      "originalTitle": "Beyond Dune",
+      "type": "movie",
+      "description": "دو خواهر و برادر برای پیدا کردن نقشه گنج پدربزرگشان راهی سفری می‌شوند که آن‌ها را به ریشه‌های خودشان می‌رساند.",
+      "shortDescription": "سفری برای پیدا کردن خانه.",
+      "poster": "/images/posters/poster-08.svg",
+      "backdrop": "/images/backdrops/backdrop-08.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2022-08-12",
+      "releaseYear": 2022,
+      "runtime": 121,
+      "ageRating": "+7",
+      "rating": 7.9,
+      "genres": [
+        "g-drama",
+        "g-family"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-award"
+      ],
+      "cast": [
+        "کیانوش صبوری",
+        "ترانه مهر",
+        "آوا رحیمی"
+      ],
+      "director": "مریم توکلی",
+      "creators": [
+        "مریم توکلی"
+      ],
+      "productionCompany": "آفرینش",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 62,
+      "popularity": 100,
+      "views": 980000,
+      "watchHours": 32939,
+      "createdAt": "2022-08-13T10:00:00.000Z",
+      "seoTitle": "آن‌سوی تپه‌ها | تماشای آنلاین در پرده",
+      "seoDescription": "سفری برای پیدا کردن خانه."
+    },
+    {
+      "id": "t-09",
+      "slug": "red-horizon",
+      "title": "افق سرخ",
+      "originalTitle": "Red Horizon",
+      "type": "movie",
+      "description": "خلبان یک مأموریت نجات در سیاره‌ای دور، باید میان نجات خدمه و برگشتن به خانه یکی را انتخاب کند.",
+      "shortDescription": "آخرین پرواز، تنها راه بازگشت است.",
+      "poster": "/images/posters/poster-09.svg",
+      "backdrop": "/images/backdrops/backdrop-09.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-09-13",
+      "releaseYear": 2024,
+      "runtime": 128,
+      "ageRating": "+15",
+      "rating": 8,
+      "genres": [
+        "g-action",
+        "g-scifi"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-award"
+      ],
+      "cast": [
+        "آرمان قاسمی",
+        "نازنین شکیبا",
+        "بابک رستگار"
+      ],
+      "director": "سینا ملکی",
+      "creators": [
+        "سینا ملکی"
+      ],
+      "productionCompany": "موج نو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 80,
+      "popularity": 107,
+      "views": 2040000,
+      "watchHours": 72533,
+      "createdAt": "2024-09-14T10:00:00.000Z",
+      "seoTitle": "افق سرخ | تماشای آنلاین در پرده",
+      "seoDescription": "آخرین پرواز، تنها راه بازگشت است."
+    },
+    {
+      "id": "t-10",
+      "slug": "echoes",
+      "title": "پژواک‌ها",
+      "originalTitle": "Echoes",
+      "type": "movie",
+      "description": "یک روان‌شناس صداهایی را ضبط می‌کند که متعلق به آینده‌اند؛ اما هر پیش‌بینی، زندگی او را به خطر می‌اندازد.",
+      "shortDescription": "صدای فردا، امروز شنیده می‌شود.",
+      "poster": "/images/posters/poster-10.svg",
+      "backdrop": "/images/backdrops/backdrop-10.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2023-01-14",
+      "releaseYear": 2023,
+      "runtime": 112,
+      "ageRating": "+12",
+      "rating": 8.3,
+      "genres": [
+        "g-thriller",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-award"
+      ],
+      "cast": [
+        "هستی مهدوی",
+        "کامران اکبری",
+        "نیکا امینی"
+      ],
+      "director": "نازنین بهرامی",
+      "creators": [
+        "نازنین بهرامی"
+      ],
+      "productionCompany": "نورفیلم",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 78,
+      "popularity": 109,
+      "views": 1560000,
+      "watchHours": 48533,
+      "createdAt": "2023-01-15T10:00:00.000Z",
+      "seoTitle": "پژواک‌ها | تماشای آنلاین در پرده",
+      "seoDescription": "صدای فردا، امروز شنیده می‌شود."
+    },
+    {
+      "id": "t-11",
+      "slug": "the-architect",
+      "title": "معمار",
+      "originalTitle": "The Architect",
+      "type": "movie",
+      "description": "زندگی یک معمار برجسته در سال‌های پرتلاطم دهه پنجاه؛ مردی که می‌خواست شهری بسازد که در آن هیچ‌کس گم نشود.",
+      "shortDescription": "شهری که از رویا ساخته شد.",
+      "poster": "/images/posters/poster-11.svg",
+      "backdrop": "/images/backdrops/backdrop-01.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2021-02-15",
+      "releaseYear": 2021,
+      "runtime": 137,
+      "ageRating": "+12",
+      "rating": 8.6,
+      "genres": [
+        "g-drama",
+        "g-history"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-award"
+      ],
+      "cast": [
+        "داریوش مهرآیین",
+        "پریسا وفایی",
+        "مجید فرهمند"
+      ],
+      "director": "لیلا فرهمند",
+      "creators": [
+        "لیلا فرهمند"
+      ],
+      "productionCompany": "آفرینش",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 70,
+      "popularity": 109,
+      "views": 1320000,
+      "watchHours": 50233,
+      "createdAt": "2021-02-16T10:00:00.000Z",
+      "seoTitle": "معمار | تماشای آنلاین در پرده",
+      "seoDescription": "شهری که از رویا ساخته شد."
+    },
+    {
+      "id": "t-12",
+      "slug": "north-wind",
+      "title": "باد شمال",
+      "originalTitle": "North Wind",
+      "type": "movie",
+      "description": "یک خبرنگار در جاده‌های برفی شمال، به مأموریتی می‌رسد که ظاهراً برای او نوشته نشده بود.",
+      "shortDescription": "در دل برف، حقیقت یخ نمی‌زند.",
+      "poster": "/images/posters/poster-12.svg",
+      "backdrop": "/images/backdrops/backdrop-02.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2022-03-16",
+      "releaseYear": 2022,
+      "runtime": 108,
+      "ageRating": "+15",
+      "rating": 7.8,
+      "genres": [
+        "g-thriller",
+        "g-action"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-award"
+      ],
+      "cast": [
+        "فرهاد نادری",
+        "لیلا فرهمند",
+        "سام درخشان"
+      ],
+      "director": "آرش صفایی",
+      "creators": [
+        "آرش صفایی"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 60,
+      "popularity": 98,
+      "views": 860000,
+      "watchHours": 25800,
+      "createdAt": "2022-03-17T10:00:00.000Z",
+      "seoTitle": "باد شمال | تماشای آنلاین در پرده",
+      "seoDescription": "در دل برف، حقیقت یخ نمی‌زند."
+    },
+    {
+      "id": "t-13",
+      "slug": "seven-letters",
+      "title": "هفت نامه",
+      "originalTitle": "Seven Letters",
+      "type": "movie",
+      "description": "هفت نامه بی‌امضا در طول ده سال، دو نفر را به هم نزدیک می‌کند؛ بدون آنکه بدانند هر دو در یک ساختمان زندگی می‌کنند.",
+      "shortDescription": "عاشقانه‌ای در هفت نامه.",
+      "poster": "/images/posters/poster-13.svg",
+      "backdrop": "/images/backdrops/backdrop-03.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-04-17",
+      "releaseYear": 2025,
+      "runtime": 103,
+      "ageRating": "+12",
+      "rating": 8.1,
+      "genres": [
+        "g-romance",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-award"
+      ],
+      "cast": [
+        "مهتاب رضایی",
+        "حامد شریفی",
+        "ترانه مهر"
+      ],
+      "director": "مریم توکلی",
+      "creators": [
+        "مریم توکلی"
+      ],
+      "productionCompany": "موج نو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 82,
+      "popularity": 108,
+      "views": 1760000,
+      "watchHours": 50356,
+      "createdAt": "2025-04-18T10:00:00.000Z",
+      "seoTitle": "هفت نامه | تماشای آنلاین در پرده",
+      "seoDescription": "عاشقانه‌ای در هفت نامه."
+    },
+    {
+      "id": "t-14",
+      "slug": "after-rain",
+      "title": "بعد از باران",
+      "originalTitle": "After Rain",
+      "type": "movie",
+      "description": "یک خانواده پس از سیل، خانه‌ای قدیمی را بازسازی می‌کنند و در دیوارهای آن خاطراتی پیدا می‌کنند که سال‌ها پنهان مانده بود.",
+      "shortDescription": "خانه‌ای که خاطره‌ها را نگه داشت.",
+      "poster": "/images/posters/poster-14.svg",
+      "backdrop": "/images/backdrops/backdrop-04.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2023-05-18",
+      "releaseYear": 2023,
+      "runtime": 97,
+      "ageRating": "+7",
+      "rating": 8,
+      "genres": [
+        "g-drama",
+        "g-family"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-award"
+      ],
+      "cast": [
+        "آوا رحیمی",
+        "کیانوش صبوری",
+        "سارا نیک‌پور"
+      ],
+      "director": "نازنین بهرامی",
+      "creators": [
+        "نازنین بهرامی"
+      ],
+      "productionCompany": "آفرینش",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 64,
+      "popularity": 101,
+      "views": 720000,
+      "watchHours": 19400,
+      "createdAt": "2023-05-19T10:00:00.000Z",
+      "seoTitle": "بعد از باران | تماشای آنلاین در پرده",
+      "seoDescription": "خانه‌ای که خاطره‌ها را نگه داشت."
+    },
+    {
+      "id": "t-15",
+      "slug": "the-keeper",
+      "title": "نگهبان",
+      "originalTitle": "The Keeper",
+      "type": "movie",
+      "description": "محافظ یک موزه پس از سرقت مرموزترین اثر تاریخی، مجبور می‌شود از مهارت‌های فراموش‌شده‌اش استفاده کند.",
+      "shortDescription": "از یک اثر، بیشتر از یک اثر محافظت می‌کند.",
+      "poster": "/images/posters/poster-15.svg",
+      "backdrop": "/images/backdrops/backdrop-05.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-06-19",
+      "releaseYear": 2024,
+      "runtime": 114,
+      "ageRating": "+15",
+      "rating": 7.7,
+      "genres": [
+        "g-action",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-award"
+      ],
+      "cast": [
+        "بابک رستگار",
+        "نازنین شکیبا",
+        "رضا شفق"
+      ],
+      "director": "سینا ملکی",
+      "creators": [
+        "سینا ملکی"
+      ],
+      "productionCompany": "نورفیلم",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 68,
+      "popularity": 100,
+      "views": 1120000,
+      "watchHours": 35467,
+      "createdAt": "2024-06-20T10:00:00.000Z",
+      "seoTitle": "نگهبان | تماشای آنلاین در پرده",
+      "seoDescription": "از یک اثر، بیشتر از یک اثر محافظت می‌کند."
+    },
+    {
+      "id": "t-16",
+      "slug": "neon-heart",
+      "title": "قلب نئون",
+      "originalTitle": "Neon Heart",
+      "type": "movie",
+      "description": "در شهری که احساسات با تراشه‌های حافظه فروخته می‌شوند، دو غریبه تصمیم می‌گیرند عاشق شدن را بدون هیچ کمکی تجربه کنند.",
+      "shortDescription": "عشقی که با هیچ تراشه‌ای ساخته نمی‌شود.",
+      "poster": "/images/posters/poster-16.svg",
+      "backdrop": "/images/backdrops/backdrop-06.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2026-07-20",
+      "releaseYear": 2026,
+      "runtime": 106,
+      "ageRating": "+12",
+      "rating": 8.2,
+      "genres": [
+        "g-romance",
+        "g-scifi"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-award"
+      ],
+      "cast": [
+        "الناز راد",
+        "سهیل آذری",
+        "مینا پناهی"
+      ],
+      "director": "پویا راد",
+      "creators": [
+        "پویا راد"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 86,
+      "popularity": 111,
+      "views": 2260000,
+      "watchHours": 66544,
+      "createdAt": "2026-07-21T10:00:00.000Z",
+      "seoTitle": "قلب نئون | تماشای آنلاین در پرده",
+      "seoDescription": "عشقی که با هیچ تراشه‌ای ساخته نمی‌شود."
+    },
+    {
+      "id": "t-17",
+      "slug": "dark-mirror",
+      "title": "آینه تاریک",
+      "originalTitle": "Dark Mirror",
+      "type": "movie",
+      "description": "یک پلیس در آستانه بازنشستگی، نسخه‌ای از خودش را در آینه می‌بیند که مرتکب جنایتی شده است.",
+      "shortDescription": "هر آینه، یک حقیقت را پنهان می‌کند.",
+      "poster": "/images/posters/poster-17.svg",
+      "backdrop": "/images/backdrops/backdrop-07.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2022-08-21",
+      "releaseYear": 2022,
+      "runtime": 119,
+      "ageRating": "+15",
+      "rating": 8.5,
+      "genres": [
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-award"
+      ],
+      "cast": [
+        "کامران اکبری",
+        "هستی مهدوی",
+        "نیکا امینی"
+      ],
+      "director": "لیلا فرهمند",
+      "creators": [
+        "لیلا فرهمند"
+      ],
+      "productionCompany": "موج نو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 74,
+      "popularity": 110,
+      "views": 1440000,
+      "watchHours": 47600,
+      "createdAt": "2022-08-22T10:00:00.000Z",
+      "seoTitle": "آینه تاریک | تماشای آنلاین در پرده",
+      "seoDescription": "هر آینه، یک حقیقت را پنهان می‌کند."
+    },
+    {
+      "id": "t-18",
+      "slug": "the-summit",
+      "title": "قله",
+      "originalTitle": "The Summit",
+      "type": "movie",
+      "description": "دو کوهنورد در ارتفاع هشت هزار متری، درست زیر قله، با انتخابی روبه‌رو می‌شوند که هیچ کتابی برایش راه‌حلی ندارد.",
+      "shortDescription": "بالاتر از ابرها، فقط انتخاب می‌ماند.",
+      "poster": "/images/posters/poster-18.svg",
+      "backdrop": "/images/backdrops/backdrop-08.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-09-22",
+      "releaseYear": 2024,
+      "runtime": 110,
+      "ageRating": "+12",
+      "rating": 8.3,
+      "genres": [
+        "g-drama",
+        "g-action"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-award"
+      ],
+      "cast": [
+        "فرهاد نادری",
+        "آیدا کریمی",
+        "کیانوش صبوری"
+      ],
+      "director": "سینا ملکی",
+      "creators": [
+        "سینا ملکی"
+      ],
+      "productionCompany": "آفرینش",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 72,
+      "popularity": 107,
+      "views": 1380000,
+      "watchHours": 42167,
+      "createdAt": "2024-09-23T10:00:00.000Z",
+      "seoTitle": "قله | تماشای آنلاین در پرده",
+      "seoDescription": "بالاتر از ابرها، فقط انتخاب می‌ماند."
+    },
+    {
+      "id": "t-19",
+      "slug": "parallel",
+      "title": "موازی",
+      "originalTitle": "Parallel",
+      "type": "movie",
+      "description": "یک فیزیکدان راهی برای دیدن زندگی‌های دیگرش پیدا می‌کند، اما در هر نسخه، کسی که دوستش دارد در خطر است.",
+      "shortDescription": "در هر زندگی، یک انتخاب متفاوت.",
+      "poster": "/images/posters/poster-19.svg",
+      "backdrop": "/images/backdrops/backdrop-09.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-01-23",
+      "releaseYear": 2025,
+      "runtime": 123,
+      "ageRating": "+15",
+      "rating": 8.6,
+      "genres": [
+        "g-scifi",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-award"
+      ],
+      "cast": [
+        "سهیل آذری",
+        "الناز راد",
+        "امید ملکی"
+      ],
+      "director": "پویا راد",
+      "creators": [
+        "پویا راد"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 92,
+      "popularity": 117,
+      "views": 2920000,
+      "watchHours": 99767,
+      "createdAt": "2025-01-24T10:00:00.000Z",
+      "seoTitle": "موازی | تماشای آنلاین در پرده",
+      "seoDescription": "در هر زندگی، یک انتخاب متفاوت."
+    },
+    {
+      "id": "t-20",
+      "slug": "winter-sun",
+      "title": "آفتاب زمستان",
+      "originalTitle": "Winter Sun",
+      "type": "movie",
+      "description": "دو همسایه قدیمی در آخرین زمستان یک محله، فرصتی دوباره برای گفتن حرف‌هایی پیدا می‌کنند که سی سال نگفته‌اند.",
+      "shortDescription": "گرم‌ترین قصه در سردترین فصل.",
+      "poster": "/images/posters/poster-20.svg",
+      "backdrop": "/images/backdrops/backdrop-10.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2021-02-24",
+      "releaseYear": 2021,
+      "runtime": 130,
+      "ageRating": "+12",
+      "rating": 8.4,
+      "genres": [
+        "g-romance",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-award"
+      ],
+      "cast": [
+        "پریسا وفایی",
+        "داریوش مهرآیین",
+        "ترانه مهر"
+      ],
+      "director": "مریم توکلی",
+      "creators": [
+        "مریم توکلی"
+      ],
+      "productionCompany": "نورفیلم",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 58,
+      "popularity": 103,
+      "views": 1080000,
+      "watchHours": 39000,
+      "createdAt": "2021-02-25T10:00:00.000Z",
+      "seoTitle": "آفتاب زمستان | تماشای آنلاین در پرده",
+      "seoDescription": "گرم‌ترین قصه در سردترین فصل."
+    },
+    {
+      "id": "t-21",
+      "slug": "the-last-caravan",
+      "title": "کاروان آخر",
+      "originalTitle": "The Last Caravan",
+      "type": "series",
+      "description": "کاروانی از بازرگانان در مسیر جاده ابریشم، نامه‌ای را حمل می‌کنند که سرنوشت دو امپراتوری به آن وابسته است.",
+      "shortDescription": "سفری حماسی در جاده ابریشم.",
+      "poster": "/images/posters/poster-21.svg",
+      "backdrop": "/images/backdrops/backdrop-01.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-03-05",
+      "releaseYear": 2024,
+      "runtime": 52,
+      "ageRating": "+15",
+      "rating": 8.8,
+      "genres": [
+        "g-history",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-weekend"
+      ],
+      "cast": [
+        "داریوش مهرآیین",
+        "پریسا وفایی",
+        "آرمان قاسمی"
+      ],
+      "director": "سینا ملکی",
+      "creators": [
+        "سینا ملکی",
+        "مریم توکلی"
+      ],
+      "productionCompany": "آفرینش",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": true,
+      "exclusive": true,
+      "trendingScore": 95,
+      "popularity": 120,
+      "views": 3420000,
+      "watchHours": 381900,
+      "createdAt": "2024-03-06T10:00:00.000Z",
+      "seoTitle": "کاروان آخر | تماشای آنلاین در پرده",
+      "seoDescription": "سفری حماسی در جاده ابریشم.",
+      "seasons": [
+        {
+          "id": "t-21-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2024,
+          "episodes": [
+            {
+              "id": "t-21-s1-e1",
+              "number": 1,
+              "title": "راه آغاز می‌شود",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2024-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-21-s1-e2",
+              "number": 2,
+              "title": "چاه آب",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2024-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-21-s1-e3",
+              "number": 3,
+              "title": "ستاره‌ای در شب",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2024-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-21-s1-e4",
+              "number": 4,
+              "title": "عهد شتربان",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2024-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-21-s1-e5",
+              "number": 5,
+              "title": "دروازه شرق",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2024-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        },
+        {
+          "id": "t-21-s2",
+          "number": 2,
+          "title": "فصل 2",
+          "year": 2025,
+          "episodes": [
+            {
+              "id": "t-21-s2-e1",
+              "number": 1,
+              "title": "خاکستر",
+              "description": "در قسمت 1 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 43,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2025-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-21-s2-e2",
+              "number": 2,
+              "title": "مسافر ناشناس",
+              "description": "در قسمت 2 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 50,
+              "thumbnail": "/images/backdrops/backdrop-06.svg",
+              "releaseDate": "2025-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-21-s2-e3",
+              "number": 3,
+              "title": "شهر بی‌نام",
+              "description": "در قسمت 3 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 39,
+              "thumbnail": "/images/backdrops/backdrop-07.svg",
+              "releaseDate": "2025-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-21-s2-e4",
+              "number": 4,
+              "title": "آخرین منزل",
+              "description": "در قسمت 4 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 46,
+              "thumbnail": "/images/backdrops/backdrop-08.svg",
+              "releaseDate": "2025-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-22",
+      "slug": "shadow-game",
+      "title": "بازی سایه",
+      "originalTitle": "Shadow Game",
+      "type": "series",
+      "description": "یک وکیل دادگستری و یک بازپرس جوان در پرونده‌ای گرفتار می‌شوند که هر سرنخ آن‌ها را به یک بازی خطرناک در بالاترین سطح شهر می‌رساند.",
+      "shortDescription": "در این بازی، برنده همیشه پنهان است.",
+      "poster": "/images/posters/poster-22.svg",
+      "backdrop": "/images/backdrops/backdrop-02.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-04-06",
+      "releaseYear": 2025,
+      "runtime": 48,
+      "ageRating": "+15",
+      "rating": 8.6,
+      "genres": [
+        "g-crime",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-weekend"
+      ],
+      "cast": [
+        "امیرحسین رستمی",
+        "هستی مهدوی",
+        "کامران اکبری"
+      ],
+      "director": "آرش صفایی",
+      "creators": [
+        "آرش صفایی"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": true,
+      "exclusive": true,
+      "trendingScore": 93,
+      "popularity": 117,
+      "views": 3120000,
+      "watchHours": 348400,
+      "createdAt": "2025-04-07T10:00:00.000Z",
+      "seoTitle": "بازی سایه | تماشای آنلاین در پرده",
+      "seoDescription": "در این بازی، برنده همیشه پنهان است.",
+      "seasons": [
+        {
+          "id": "t-22-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2025,
+          "episodes": [
+            {
+              "id": "t-22-s1-e1",
+              "number": 1,
+              "title": "مهره اول",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2025-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-22-s1-e2",
+              "number": 2,
+              "title": "قانون سکوت",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2025-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-22-s1-e3",
+              "number": 3,
+              "title": "شاهد بی‌نام",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2025-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-22-s1-e4",
+              "number": 4,
+              "title": "حرکت اسب",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2025-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-22-s1-e5",
+              "number": 5,
+              "title": "کیش و مات",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2025-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        },
+        {
+          "id": "t-22-s2",
+          "number": 2,
+          "title": "فصل 2",
+          "year": 2026,
+          "episodes": [
+            {
+              "id": "t-22-s2-e1",
+              "number": 1,
+              "title": "بازگشت",
+              "description": "در قسمت 1 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 43,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2026-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-22-s2-e2",
+              "number": 2,
+              "title": "دو رو",
+              "description": "در قسمت 2 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 50,
+              "thumbnail": "/images/backdrops/backdrop-06.svg",
+              "releaseDate": "2026-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-22-s2-e3",
+              "number": 3,
+              "title": "خانه آینه",
+              "description": "در قسمت 3 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 39,
+              "thumbnail": "/images/backdrops/backdrop-07.svg",
+              "releaseDate": "2026-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-22-s2-e4",
+              "number": 4,
+              "title": "آخرین حرکت",
+              "description": "در قسمت 4 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 46,
+              "thumbnail": "/images/backdrops/backdrop-08.svg",
+              "releaseDate": "2026-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-23",
+      "slug": "dreamscape",
+      "title": "رویابافت",
+      "originalTitle": "Dreamscape",
+      "type": "series",
+      "description": "گروهی از محققان می‌توانند وارد رویای دیگران شوند، اما یکی از آن‌ها متوجه می‌شود رویای خودش را کسی دیگر کنترل می‌کند.",
+      "shortDescription": "وقتی خوابیدن خطرناک می‌شود.",
+      "poster": "/images/posters/poster-23.svg",
+      "backdrop": "/images/backdrops/backdrop-03.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2023-05-07",
+      "releaseYear": 2023,
+      "runtime": 45,
+      "ageRating": "+12",
+      "rating": 8.5,
+      "genres": [
+        "g-scifi",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-weekend"
+      ],
+      "cast": [
+        "الناز راد",
+        "سهیل آذری",
+        "شیرین آذر"
+      ],
+      "director": "پویا راد",
+      "creators": [
+        "پویا راد",
+        "نازنین بهرامی"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 87,
+      "popularity": 114,
+      "views": 2540000,
+      "watchHours": 283633,
+      "createdAt": "2023-05-08T10:00:00.000Z",
+      "seoTitle": "رویابافت | تماشای آنلاین در پرده",
+      "seoDescription": "وقتی خوابیدن خطرناک می‌شود.",
+      "seasons": [
+        {
+          "id": "t-23-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2023,
+          "episodes": [
+            {
+              "id": "t-23-s1-e1",
+              "number": 1,
+              "title": "شروع",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2023-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-23-s1-e2",
+              "number": 2,
+              "title": "اتاق قرمز",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2023-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-23-s1-e3",
+              "number": 3,
+              "title": "بی‌وزنی",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2023-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-23-s1-e4",
+              "number": 4,
+              "title": "مسافر",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2023-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-23-s1-e5",
+              "number": 5,
+              "title": "بیداری",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2023-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        },
+        {
+          "id": "t-23-s2",
+          "number": 2,
+          "title": "فصل 2",
+          "year": 2024,
+          "episodes": [
+            {
+              "id": "t-23-s2-e1",
+              "number": 1,
+              "title": "لبه",
+              "description": "در قسمت 1 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 43,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2024-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-23-s2-e2",
+              "number": 2,
+              "title": "شهر خاموش",
+              "description": "در قسمت 2 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 50,
+              "thumbnail": "/images/backdrops/backdrop-06.svg",
+              "releaseDate": "2024-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-23-s2-e3",
+              "number": 3,
+              "title": "پروانه",
+              "description": "در قسمت 3 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 39,
+              "thumbnail": "/images/backdrops/backdrop-07.svg",
+              "releaseDate": "2024-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-23-s2-e4",
+              "number": 4,
+              "title": "لایه نهم",
+              "description": "در قسمت 4 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 46,
+              "thumbnail": "/images/backdrops/backdrop-08.svg",
+              "releaseDate": "2024-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-24",
+      "slug": "the-signal",
+      "title": "سیگنال",
+      "originalTitle": "The Signal",
+      "type": "series",
+      "description": "یک تکنسین رادیو در ایستگاهی دورافتاده سیگنالی را رمزگشایی می‌کند که از فردا فرستاده شده است.",
+      "shortDescription": "پیامی از فردا، امروز رسید.",
+      "poster": "/images/posters/poster-24.svg",
+      "backdrop": "/images/backdrops/backdrop-04.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2026-06-08",
+      "releaseYear": 2026,
+      "runtime": 50,
+      "ageRating": "+15",
+      "rating": 8.7,
+      "genres": [
+        "g-scifi",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-weekend"
+      ],
+      "cast": [
+        "آرمان قاسمی",
+        "لیلا فرهمند",
+        "سام درخشان"
+      ],
+      "director": "پویا راد",
+      "creators": [
+        "پویا راد"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": true,
+      "exclusive": true,
+      "trendingScore": 99,
+      "popularity": 120,
+      "views": 4360000,
+      "watchHours": 271289,
+      "createdAt": "2026-06-09T10:00:00.000Z",
+      "seoTitle": "سیگنال | تماشای آنلاین در پرده",
+      "seoDescription": "پیامی از فردا، امروز رسید.",
+      "seasons": [
+        {
+          "id": "t-24-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2026,
+          "episodes": [
+            {
+              "id": "t-24-s1-e1",
+              "number": 1,
+              "title": "فرکانس ۱۰۸",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2026-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-24-s1-e2",
+              "number": 2,
+              "title": "صدای برف",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2026-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-24-s1-e3",
+              "number": 3,
+              "title": "اتاق بی‌پنجره",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2026-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-24-s1-e4",
+              "number": 4,
+              "title": "پاسخ",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2026-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-24-s1-e5",
+              "number": 5,
+              "title": "سکوت",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2026-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-25",
+      "slug": "paper-moon",
+      "title": "ماه کاغذی",
+      "originalTitle": "Paper Moon",
+      "type": "series",
+      "description": "دو نویسنده که هرگز همدیگر را ندیده‌اند، از طریق نامه‌هایی که در کتابخانه‌ای قدیمی جا گذاشته شده‌اند، عاشق هم می‌شوند.",
+      "shortDescription": "عاشقانه‌ای که با کاغذ شروع شد.",
+      "poster": "/images/posters/poster-25.svg",
+      "backdrop": "/images/backdrops/backdrop-05.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-07-09",
+      "releaseYear": 2024,
+      "runtime": 42,
+      "ageRating": "+12",
+      "rating": 8.2,
+      "genres": [
+        "g-romance",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-weekend"
+      ],
+      "cast": [
+        "مهتاب رضایی",
+        "حامد شریفی",
+        "آوا رحیمی"
+      ],
+      "director": "مریم توکلی",
+      "creators": [
+        "مریم توکلی"
+      ],
+      "productionCompany": "موج نو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 79,
+      "popularity": 108,
+      "views": 1680000,
+      "watchHours": 187600,
+      "createdAt": "2024-07-10T10:00:00.000Z",
+      "seoTitle": "ماه کاغذی | تماشای آنلاین در پرده",
+      "seoDescription": "عاشقانه‌ای که با کاغذ شروع شد.",
+      "seasons": [
+        {
+          "id": "t-25-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2024,
+          "episodes": [
+            {
+              "id": "t-25-s1-e1",
+              "number": 1,
+              "title": "نامه اول",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2024-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-25-s1-e2",
+              "number": 2,
+              "title": "کافه نیمه‌شب",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2024-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-25-s1-e3",
+              "number": 3,
+              "title": "باران",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2024-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-25-s1-e4",
+              "number": 4,
+              "title": "تصمیم",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2024-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-25-s1-e5",
+              "number": 5,
+              "title": "ماه کامل",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2024-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        },
+        {
+          "id": "t-25-s2",
+          "number": 2,
+          "title": "فصل 2",
+          "year": 2025,
+          "episodes": [
+            {
+              "id": "t-25-s2-e1",
+              "number": 1,
+              "title": "بازگشت",
+              "description": "در قسمت 1 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 43,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2025-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-25-s2-e2",
+              "number": 2,
+              "title": "فاصله",
+              "description": "در قسمت 2 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 50,
+              "thumbnail": "/images/backdrops/backdrop-06.svg",
+              "releaseDate": "2025-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-25-s2-e3",
+              "number": 3,
+              "title": "یک روز دیگر",
+              "description": "در قسمت 3 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 39,
+              "thumbnail": "/images/backdrops/backdrop-07.svg",
+              "releaseDate": "2025-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-25-s2-e4",
+              "number": 4,
+              "title": "کاغذ و آتش",
+              "description": "در قسمت 4 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 46,
+              "thumbnail": "/images/backdrops/backdrop-08.svg",
+              "releaseDate": "2025-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-26",
+      "slug": "the-investigator",
+      "title": "کارآگاه",
+      "originalTitle": "The Investigator",
+      "type": "series",
+      "description": "کارآگاهی که حافظه‌اش را از دست داده، پرونده‌های حل‌نشده‌اش را دوباره باز می‌کند و هر بار به خودش مشکوک‌تر می‌شود.",
+      "shortDescription": "هر پرونده، بخشی از خودش را پنهان کرده است.",
+      "poster": "/images/posters/poster-26.svg",
+      "backdrop": "/images/backdrops/backdrop-06.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-08-10",
+      "releaseYear": 2025,
+      "runtime": 55,
+      "ageRating": "+15",
+      "rating": 8.4,
+      "genres": [
+        "g-crime",
+        "g-thriller"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-weekend"
+      ],
+      "cast": [
+        "رضا شفق",
+        "مینا پناهی",
+        "بهرام کیانی"
+      ],
+      "director": "لیلا فرهمند",
+      "creators": [
+        "لیلا فرهمند"
+      ],
+      "productionCompany": "نورفیلم",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 85,
+      "popularity": 112,
+      "views": 2320000,
+      "watchHours": 259067,
+      "createdAt": "2025-08-11T10:00:00.000Z",
+      "seoTitle": "کارآگاه | تماشای آنلاین در پرده",
+      "seoDescription": "هر پرونده، بخشی از خودش را پنهان کرده است.",
+      "seasons": [
+        {
+          "id": "t-26-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2025,
+          "episodes": [
+            {
+              "id": "t-26-s1-e1",
+              "number": 1,
+              "title": "پرونده اول",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2025-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-26-s1-e2",
+              "number": 2,
+              "title": "زخم کهنه",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2025-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-26-s1-e3",
+              "number": 3,
+              "title": "دروغ",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2025-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-26-s1-e4",
+              "number": 4,
+              "title": "شهود",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2025-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-26-s1-e5",
+              "number": 5,
+              "title": "اعتراف",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2025-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        },
+        {
+          "id": "t-26-s2",
+          "number": 2,
+          "title": "فصل 2",
+          "year": 2026,
+          "episodes": [
+            {
+              "id": "t-26-s2-e1",
+              "number": 1,
+              "title": "پرونده دوم",
+              "description": "در قسمت 1 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 43,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2026-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-26-s2-e2",
+              "number": 2,
+              "title": "سایه",
+              "description": "در قسمت 2 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 50,
+              "thumbnail": "/images/backdrops/backdrop-06.svg",
+              "releaseDate": "2026-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-26-s2-e3",
+              "number": 3,
+              "title": "شکار",
+              "description": "در قسمت 3 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 39,
+              "thumbnail": "/images/backdrops/backdrop-07.svg",
+              "releaseDate": "2026-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-26-s2-e4",
+              "number": 4,
+              "title": "حقیقت",
+              "description": "در قسمت 4 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 46,
+              "thumbnail": "/images/backdrops/backdrop-08.svg",
+              "releaseDate": "2026-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-27",
+      "slug": "lost-frequency",
+      "title": "فرکانس گمشده",
+      "originalTitle": "Lost Frequency",
+      "type": "series",
+      "description": "مجری یک برنامه رادیویی شبانه هر شب تماسی از یک شنونده می‌گیرد که آینده را پیش‌بینی می‌کند.",
+      "shortDescription": "شنونده‌ای که فردا را می‌داند.",
+      "poster": "/images/posters/poster-27.svg",
+      "backdrop": "/images/backdrops/backdrop-07.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2023-09-11",
+      "releaseYear": 2023,
+      "runtime": 47,
+      "ageRating": "+12",
+      "rating": 8.1,
+      "genres": [
+        "g-thriller",
+        "g-scifi"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-weekend"
+      ],
+      "cast": [
+        "کامران اکبری",
+        "نیکا امینی",
+        "بابک رستگار"
+      ],
+      "director": "آرش صفایی",
+      "creators": [
+        "آرش صفایی"
+      ],
+      "productionCompany": "نورفیلم",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 75,
+      "popularity": 106,
+      "views": 1460000,
+      "watchHours": 163033,
+      "createdAt": "2023-09-12T10:00:00.000Z",
+      "seoTitle": "فرکانس گمشده | تماشای آنلاین در پرده",
+      "seoDescription": "شنونده‌ای که فردا را می‌داند.",
+      "seasons": [
+        {
+          "id": "t-27-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2023,
+          "episodes": [
+            {
+              "id": "t-27-s1-e1",
+              "number": 1,
+              "title": "قطع",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2023-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-27-s1-e2",
+              "number": 2,
+              "title": "صدا",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2023-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-27-s1-e3",
+              "number": 3,
+              "title": "تداخل",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2023-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-27-s1-e4",
+              "number": 4,
+              "title": "خط چهارم",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2023-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-27-s1-e5",
+              "number": 5,
+              "title": "پخش زنده",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2023-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        },
+        {
+          "id": "t-27-s2",
+          "number": 2,
+          "title": "فصل 2",
+          "year": 2024,
+          "episodes": [
+            {
+              "id": "t-27-s2-e1",
+              "number": 1,
+              "title": "موج",
+              "description": "در قسمت 1 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 43,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2024-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-27-s2-e2",
+              "number": 2,
+              "title": "کد",
+              "description": "در قسمت 2 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 50,
+              "thumbnail": "/images/backdrops/backdrop-06.svg",
+              "releaseDate": "2024-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-27-s2-e3",
+              "number": 3,
+              "title": "مخاطب",
+              "description": "در قسمت 3 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 39,
+              "thumbnail": "/images/backdrops/backdrop-07.svg",
+              "releaseDate": "2024-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-27-s2-e4",
+              "number": 4,
+              "title": "خاموشی",
+              "description": "در قسمت 4 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 46,
+              "thumbnail": "/images/backdrops/backdrop-08.svg",
+              "releaseDate": "2024-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-28",
+      "slug": "golden-hour",
+      "title": "ساعت طلایی",
+      "originalTitle": "Golden Hour",
+      "type": "series",
+      "description": "سه نسل از یک خانواده در یک کافه کوچک کنار هم زندگی می‌کنند؛ جایی که هر روز ساعت پنج، قصه‌ای تازه شروع می‌شود.",
+      "shortDescription": "قصه‌های یک کافه در ساعت پنج.",
+      "poster": "/images/posters/poster-28.svg",
+      "backdrop": "/images/backdrops/backdrop-08.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2024-01-12",
+      "releaseYear": 2024,
+      "runtime": 40,
+      "ageRating": "+7",
+      "rating": 8,
+      "genres": [
+        "g-drama",
+        "g-family"
+      ],
+      "categories": [
+        "cat-originals",
+        "cat-weekend"
+      ],
+      "cast": [
+        "ترانه مهر",
+        "کیانوش صبوری",
+        "سارا نیک‌پور"
+      ],
+      "director": "نازنین بهرامی",
+      "creators": [
+        "نازنین بهرامی"
+      ],
+      "productionCompany": "آفرینش",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 66,
+      "popularity": 102,
+      "views": 1020000,
+      "watchHours": 63467,
+      "createdAt": "2024-01-13T10:00:00.000Z",
+      "seoTitle": "ساعت طلایی | تماشای آنلاین در پرده",
+      "seoDescription": "قصه‌های یک کافه در ساعت پنج.",
+      "seasons": [
+        {
+          "id": "t-28-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2024,
+          "episodes": [
+            {
+              "id": "t-28-s1-e1",
+              "number": 1,
+              "title": "صبح",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2024-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-28-s1-e2",
+              "number": 2,
+              "title": "عصرانه",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2024-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-28-s1-e3",
+              "number": 3,
+              "title": "غروب",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2024-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-28-s1-e4",
+              "number": 4,
+              "title": "شب",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2024-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-28-s1-e5",
+              "number": 5,
+              "title": "طلوع",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2024-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-29",
+      "slug": "the-witness",
+      "title": "شاهد",
+      "originalTitle": "The Witness",
+      "type": "series",
+      "description": "تنها شاهد یک جنایت، دختری نوجوان است که نقاشی می‌کشد؛ نقاشی‌هایی که پلیس را به حقیقت نزدیک می‌کند.",
+      "shortDescription": "حقیقت را نقاشی کرده است.",
+      "poster": "/images/posters/poster-29.svg",
+      "backdrop": "/images/backdrops/backdrop-09.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2025-02-13",
+      "releaseYear": 2025,
+      "runtime": 49,
+      "ageRating": "+15",
+      "rating": 8.3,
+      "genres": [
+        "g-crime",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-trending",
+        "cat-weekend"
+      ],
+      "cast": [
+        "هستی مهدوی",
+        "امیرحسین رستمی",
+        "آیدا کریمی"
+      ],
+      "director": "مریم توکلی",
+      "creators": [
+        "مریم توکلی",
+        "آرش صفایی"
+      ],
+      "productionCompany": "موج نو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 81,
+      "popularity": 110,
+      "views": 1820000,
+      "watchHours": 203233,
+      "createdAt": "2025-02-14T10:00:00.000Z",
+      "seoTitle": "شاهد | تماشای آنلاین در پرده",
+      "seoDescription": "حقیقت را نقاشی کرده است.",
+      "seasons": [
+        {
+          "id": "t-29-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2025,
+          "episodes": [
+            {
+              "id": "t-29-s1-e1",
+              "number": 1,
+              "title": "شب حادثه",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2025-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-29-s1-e2",
+              "number": 2,
+              "title": "چهره",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2025-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-29-s1-e3",
+              "number": 3,
+              "title": "پنجره",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2025-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-29-s1-e4",
+              "number": 4,
+              "title": "دوربین",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2025-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-29-s1-e5",
+              "number": 5,
+              "title": "سکوت",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2025-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        },
+        {
+          "id": "t-29-s2",
+          "number": 2,
+          "title": "فصل 2",
+          "year": 2026,
+          "episodes": [
+            {
+              "id": "t-29-s2-e1",
+              "number": 1,
+              "title": "دادگاه",
+              "description": "در قسمت 1 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 43,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2026-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-29-s2-e2",
+              "number": 2,
+              "title": "پرونده",
+              "description": "در قسمت 2 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 50,
+              "thumbnail": "/images/backdrops/backdrop-06.svg",
+              "releaseDate": "2026-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-29-s2-e3",
+              "number": 3,
+              "title": "سایه",
+              "description": "در قسمت 3 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 39,
+              "thumbnail": "/images/backdrops/backdrop-07.svg",
+              "releaseDate": "2026-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-29-s2-e4",
+              "number": 4,
+              "title": "حکم",
+              "description": "در قسمت 4 از فصل 2، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 46,
+              "thumbnail": "/images/backdrops/backdrop-08.svg",
+              "releaseDate": "2026-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-30",
+      "slug": "night-shift",
+      "title": "شیفت شب",
+      "originalTitle": "Night Shift",
+      "type": "series",
+      "description": "کارکنان یک بیمارستان کوچک در شیفت شب، میان اتفاقات عجیب و بیماران عجیب‌تر، بالاخره یاد می‌گیرند چطور با هم کنار بیایند.",
+      "shortDescription": "شب‌ها همه‌چیز فرق دارد.",
+      "poster": "/images/posters/poster-30.svg",
+      "backdrop": "/images/backdrops/backdrop-10.svg",
+      "trailerUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+      "releaseDate": "2026-03-14",
+      "releaseYear": 2026,
+      "runtime": 38,
+      "ageRating": "+12",
+      "rating": 7.9,
+      "genres": [
+        "g-comedy",
+        "g-drama"
+      ],
+      "categories": [
+        "cat-weekend",
+        "cat-weekend"
+      ],
+      "cast": [
+        "سام درخشان",
+        "مینا پناهی",
+        "بهرام کیانی"
+      ],
+      "director": "آرش صفایی",
+      "creators": [
+        "آرش صفایی"
+      ],
+      "productionCompany": "پرده استودیو",
+      "country": "ایران",
+      "languages": [
+        "فارسی",
+        "انگلیسی"
+      ],
+      "subtitles": [
+        "فارسی",
+        "انگلیسی",
+        "عربی"
+      ],
+      "quality": "4K HDR",
+      "status": "published",
+      "featured": false,
+      "exclusive": false,
+      "trendingScore": 73,
+      "popularity": 103,
+      "views": 1240000,
+      "watchHours": 77156,
+      "createdAt": "2026-03-15T10:00:00.000Z",
+      "seoTitle": "شیفت شب | تماشای آنلاین در پرده",
+      "seoDescription": "شب‌ها همه‌چیز فرق دارد.",
+      "seasons": [
+        {
+          "id": "t-30-s1",
+          "number": 1,
+          "title": "فصل 1",
+          "year": 2026,
+          "episodes": [
+            {
+              "id": "t-30-s1-e1",
+              "number": 1,
+              "title": "اولین شب",
+              "description": "در قسمت 1 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 38,
+              "thumbnail": "/images/backdrops/backdrop-01.svg",
+              "releaseDate": "2026-02-05",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-30-s1-e2",
+              "number": 2,
+              "title": "مهمان ناخوانده",
+              "description": "در قسمت 2 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 45,
+              "thumbnail": "/images/backdrops/backdrop-02.svg",
+              "releaseDate": "2026-03-08",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-30-s1-e3",
+              "number": 3,
+              "title": "کافه تعطیل",
+              "description": "در قسمت 3 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 52,
+              "thumbnail": "/images/backdrops/backdrop-03.svg",
+              "releaseDate": "2026-04-11",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-30-s1-e4",
+              "number": 4,
+              "title": "دورهمی",
+              "description": "در قسمت 4 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 41,
+              "thumbnail": "/images/backdrops/backdrop-04.svg",
+              "releaseDate": "2026-05-14",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            },
+            {
+              "id": "t-30-s1-e5",
+              "number": 5,
+              "title": "صبح شد",
+              "description": "در قسمت 5 از فصل 1، ماجرا پیچیده‌تر می‌شود و شخصیت‌ها با انتخابی تازه روبه‌رو می‌شوند.",
+              "duration": 48,
+              "thumbnail": "/images/backdrops/backdrop-05.svg",
+              "releaseDate": "2026-06-17",
+              "sourceUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "genres": [
+    {
+      "id": "g-action",
+      "name": "اکشن",
+      "slug": "action",
+      "description": "هیجان، تعقیب و لحظه‌های نفس‌گیر",
+      "artwork": "/images/backdrops/backdrop-01.svg",
+      "color": "#ff7043"
+    },
+    {
+      "id": "g-drama",
+      "name": "درام",
+      "slug": "drama",
+      "description": "قصه‌های انسانی که در ذهن می‌مانند",
+      "artwork": "/images/backdrops/backdrop-02.svg",
+      "color": "#e5b567"
+    },
+    {
+      "id": "g-thriller",
+      "name": "معمایی",
+      "slug": "mystery",
+      "description": "رازها، معماها و پایان‌های غافلگیرکننده",
+      "artwork": "/images/backdrops/backdrop-03.svg",
+      "color": "#7c83fd"
+    },
+    {
+      "id": "g-scifi",
+      "name": "علمی‌تخیلی",
+      "slug": "sci-fi",
+      "description": "آینده‌ای نزدیک‌تر از آنچه فکر می‌کنید",
+      "artwork": "/images/backdrops/backdrop-04.svg",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "g-comedy",
+      "name": "کمدی",
+      "slug": "comedy",
+      "description": "خنده‌های گرم برای شب‌های طولانی",
+      "artwork": "/images/backdrops/backdrop-05.svg",
+      "color": "#fbbf24"
+    },
+    {
+      "id": "g-crime",
+      "name": "جنایی",
+      "slug": "crime",
+      "description": "پرونده‌هایی در مرز تاریکی و حقیقت",
+      "artwork": "/images/backdrops/backdrop-06.svg",
+      "color": "#f87171"
+    },
+    {
+      "id": "g-romance",
+      "name": "عاشقانه",
+      "slug": "romance",
+      "description": "دل‌بستگی‌هایی که مسیرشان آسان نیست",
+      "artwork": "/images/backdrops/backdrop-07.svg",
+      "color": "#fb7185"
+    },
+    {
+      "id": "g-history",
+      "name": "تاریخی",
+      "slug": "history",
+      "description": "روایت‌های ماندگار از روزگاران دور",
+      "artwork": "/images/backdrops/backdrop-08.svg",
+      "color": "#d6b36a"
+    },
+    {
+      "id": "g-documentary",
+      "name": "مستند",
+      "slug": "documentary",
+      "description": "نگاه تازه به جهان واقعی",
+      "artwork": "/images/backdrops/backdrop-09.svg",
+      "color": "#34d399"
+    },
+    {
+      "id": "g-family",
+      "name": "خانوادگی",
+      "slug": "family",
+      "description": "قصه‌هایی برای تماشای کنار هم",
+      "artwork": "/images/backdrops/backdrop-10.svg",
+      "color": "#60a5fa"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-originals",
+      "name": "پرده اورجینال",
+      "slug": "pardeh-originals",
+      "description": "تولیدات اختصاصی پرده",
+      "image": "/images/backdrops/backdrop-01.svg",
+      "order": 1,
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "cat-trending",
+      "name": "داغ‌ترین‌ها",
+      "slug": "trending",
+      "description": "پرتماشاترین‌های این هفته",
+      "image": "/images/backdrops/backdrop-02.svg",
+      "order": 2,
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "cat-award",
+      "name": "برنده‌جوایز",
+      "slug": "award-winning",
+      "description": "آثار تحسین‌شده منتقدان",
+      "image": "/images/backdrops/backdrop-03.svg",
+      "order": 3,
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "cat-weekend",
+      "name": "آخر هفته",
+      "slug": "weekend",
+      "description": "انتخاب‌های بی‌نقص برای تعطیلات",
+      "image": "/images/backdrops/backdrop-04.svg",
+      "order": 4,
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "cat-family",
+      "name": "خانواده",
+      "slug": "family",
+      "description": "تماشای جمعی برای همه سنین",
+      "image": "/images/backdrops/backdrop-05.svg",
+      "order": 5,
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "cat-classic",
+      "name": "کلاسیک‌ها",
+      "slug": "classics",
+      "description": "فیلم‌هایی که هرگز کهنه نمی‌شوند",
+      "image": "/images/backdrops/backdrop-06.svg",
+      "order": 6,
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "cat-world",
+      "name": "سینمای جهان",
+      "slug": "world-cinema",
+      "description": "داستان‌هایی از سراسر دنیا",
+      "image": "/images/backdrops/backdrop-07.svg",
+      "order": 7,
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "cat-short",
+      "name": "کوتاه و خاص",
+      "slug": "short-and-special",
+      "description": "تجربه‌های کوتاه اما فراموش‌نشدنی",
+      "image": "/images/backdrops/backdrop-08.svg",
+      "order": 8,
+      "active": false,
+      "featured": false
+    }
+  ],
+  "collections": [
+    {
+      "id": "col-1",
+      "title": "داغ‌ترین‌های این هفته",
+      "slug": "trending-now",
+      "description": "آثاری که این هفته همه درباره‌شان حرف می‌زنند.",
+      "image": "/images/backdrops/backdrop-01.svg",
+      "titleIds": [
+        "t-01",
+        "t-03",
+        "t-21",
+        "t-24",
+        "t-05",
+        "t-22",
+        "t-19"
+      ],
+      "order": 1,
+      "visible": true,
+      "featured": true,
+      "startsAt": "2026-12-20",
+      "endsAt": "2027-01-05"
+    },
+    {
+      "id": "col-2",
+      "title": "انتخاب سردبیر",
+      "slug": "editors-choice",
+      "description": "قصه‌هایی که به نظر ما شایسته یک شب بی‌فراموش‌شدنی‌اند.",
+      "image": "/images/backdrops/backdrop-02.svg",
+      "titleIds": [
+        "t-11",
+        "t-20",
+        "t-02",
+        "t-21",
+        "t-10",
+        "t-16"
+      ],
+      "order": 2,
+      "visible": true,
+      "featured": true,
+      "startsAt": "2026-12-01",
+      "endsAt": "2027-02-01"
+    },
+    {
+      "id": "col-3",
+      "title": "بهترین فیلم‌ها",
+      "slug": "best-movies",
+      "description": "منتخبی از تحسین‌شده‌ترین فیلم‌های پرده.",
+      "image": "/images/backdrops/backdrop-03.svg",
+      "titleIds": [
+        "t-03",
+        "t-05",
+        "t-01",
+        "t-11",
+        "t-19",
+        "t-17"
+      ],
+      "order": 3,
+      "visible": true,
+      "featured": false,
+      "startsAt": "2026-11-01",
+      "endsAt": "2027-03-01"
+    },
+    {
+      "id": "col-4",
+      "title": "سریال‌های اعتیادآور",
+      "slug": "binge-worthy-series",
+      "description": "از قسمت اول تا آخر، بلند نشوید.",
+      "image": "/images/backdrops/backdrop-04.svg",
+      "titleIds": [
+        "t-24",
+        "t-21",
+        "t-22",
+        "t-23",
+        "t-26",
+        "t-29"
+      ],
+      "order": 4,
+      "visible": true,
+      "featured": true,
+      "startsAt": "2026-12-15",
+      "endsAt": "2027-01-30"
+    },
+    {
+      "id": "col-5",
+      "title": "پیشنهاد آخر هفته",
+      "slug": "weekend-picks",
+      "description": "ترکیبی از هیجان، خنده و قصه‌های گرم برای دو روز تعطیل.",
+      "image": "/images/backdrops/backdrop-05.svg",
+      "titleIds": [
+        "t-14",
+        "t-13",
+        "t-18",
+        "t-28",
+        "t-30",
+        "t-12"
+      ],
+      "order": 5,
+      "visible": true,
+      "featured": false,
+      "startsAt": "2026-12-24",
+      "endsAt": "2027-01-10"
+    }
+  ],
+  "people": [
+    {
+      "id": "person-1",
+      "name": "آرش صفایی",
+      "role": "director",
+      "biography": "کارگردان و فیلم‌نامه‌نویس با تمرکز بر تریلرهای شهری و روایت‌های معمایی.",
+      "image": "/images/avatars/avatar-1.svg",
+      "birthYear": 1982,
+      "contentIds": [
+        "t-01",
+        "t-06",
+        "t-12",
+        "t-22",
+        "t-27",
+        "t-30"
+      ]
+    },
+    {
+      "id": "person-2",
+      "name": "مریم توکلی",
+      "role": "director",
+      "biography": "کارگردان درام‌های انسانی و عاشقانه‌هایی که با جزئیات زندگی روزمره ساخته می‌شوند.",
+      "image": "/images/avatars/avatar-2.svg",
+      "birthYear": 1986,
+      "contentIds": [
+        "t-02",
+        "t-08",
+        "t-13",
+        "t-20",
+        "t-25",
+        "t-29"
+      ]
+    },
+    {
+      "id": "person-3",
+      "name": "پویا راد",
+      "role": "director",
+      "biography": "سازنده آثار علمی‌تخیلی با نگاه فلسفی به فناوری و آینده.",
+      "image": "/images/avatars/avatar-3.svg",
+      "birthYear": 1989,
+      "contentIds": [
+        "t-03",
+        "t-07",
+        "t-16",
+        "t-19",
+        "t-23",
+        "t-24"
+      ]
+    },
+    {
+      "id": "person-4",
+      "name": "سینا ملکی",
+      "role": "director",
+      "biography": "کارگردان آثار حماسی و اکشن با تجربه تولید در مقیاس بزرگ.",
+      "image": "/images/avatars/avatar-4.svg",
+      "birthYear": 1980,
+      "contentIds": [
+        "t-05",
+        "t-09",
+        "t-15",
+        "t-18",
+        "t-21"
+      ]
+    },
+    {
+      "id": "person-5",
+      "name": "لیلا فرهمند",
+      "role": "director",
+      "biography": "کارگردان و تهیه‌کننده سریال‌های جنایی و معمایی.",
+      "image": "/images/avatars/avatar-5.svg",
+      "birthYear": 1984,
+      "contentIds": [
+        "t-11",
+        "t-17",
+        "t-26"
+      ]
+    },
+    {
+      "id": "person-6",
+      "name": "امیرحسین رستمی",
+      "role": "actor",
+      "biography": "بازیگر سینما و تلویزیون، شناخته‌شده برای نقش‌های پیچیده و چندلایه.",
+      "image": "/images/avatars/avatar-6.svg",
+      "birthYear": 1985,
+      "contentIds": [
+        "t-01",
+        "t-22",
+        "t-29"
+      ]
+    },
+    {
+      "id": "person-7",
+      "name": "هستی مهدوی",
+      "role": "actor",
+      "biography": "بازیگر جوان و مستعد که در نقش‌های دراماتیک درخشیده است.",
+      "image": "/images/avatars/avatar-7.svg",
+      "birthYear": 1994,
+      "contentIds": [
+        "t-01",
+        "t-10",
+        "t-17",
+        "t-22",
+        "t-29"
+      ]
+    },
+    {
+      "id": "person-8",
+      "name": "الناز راد",
+      "role": "actor",
+      "biography": "بازیگر نقش‌های علمی‌تخیلی و عاشقانه با حضور در چندین تولید اورجینال پرده.",
+      "image": "/images/avatars/avatar-8.svg",
+      "birthYear": 1992,
+      "contentIds": [
+        "t-07",
+        "t-16",
+        "t-19",
+        "t-23"
+      ]
+    },
+    {
+      "id": "person-9",
+      "name": "سهیل آذری",
+      "role": "actor",
+      "biography": "بازیگر و صداپیشه با تجربه در نقش‌های اکشن و درام.",
+      "image": "/images/avatars/avatar-1.svg",
+      "birthYear": 1988,
+      "contentIds": [
+        "t-03",
+        "t-16",
+        "t-19",
+        "t-23"
+      ]
+    },
+    {
+      "id": "person-10",
+      "name": "پریسا وفایی",
+      "role": "actor",
+      "biography": "بازیگر باسابقه تئاتر و سینما با نقش‌آفرینی‌های به‌یادماندنی.",
+      "image": "/images/avatars/avatar-2.svg",
+      "birthYear": 1979,
+      "contentIds": [
+        "t-05",
+        "t-11",
+        "t-20",
+        "t-21"
+      ]
+    },
+    {
+      "id": "person-11",
+      "name": "داریوش مهرآیین",
+      "role": "actor",
+      "biography": "از چهره‌های شناخته‌شده سینمای ایران با بیش از سه دهه فعالیت.",
+      "image": "/images/avatars/avatar-3.svg",
+      "birthYear": 1974,
+      "contentIds": [
+        "t-05",
+        "t-11",
+        "t-20",
+        "t-21"
+      ]
+    },
+    {
+      "id": "person-12",
+      "name": "مهتاب رضایی",
+      "role": "actor",
+      "biography": "بازیگر فیلم‌های عاشقانه و درام‌های اجتماعی.",
+      "image": "/images/avatars/avatar-4.svg",
+      "birthYear": 1991,
+      "contentIds": [
+        "t-04",
+        "t-13",
+        "t-25"
+      ]
+    },
+    {
+      "id": "person-13",
+      "name": "سام درخشان",
+      "role": "actor",
+      "biography": "بازیگر کمدی و درام با حس طنز طبیعی.",
+      "image": "/images/avatars/avatar-5.svg",
+      "birthYear": 1987,
+      "contentIds": [
+        "t-06",
+        "t-12",
+        "t-24",
+        "t-30"
+      ]
+    },
+    {
+      "id": "person-14",
+      "name": "نگار افشاری",
+      "role": "writer",
+      "biography": "فیلم‌نامه‌نویس و نمایشنامه‌نویس با تمرکز بر درام‌های روان‌شناختی.",
+      "image": "/images/avatars/avatar-6.svg",
+      "birthYear": 1989,
+      "contentIds": [
+        "t-02",
+        "t-10",
+        "t-17"
+      ]
+    },
+    {
+      "id": "person-15",
+      "name": "بهرام کیانی",
+      "role": "producer",
+      "biography": "تهیه‌کننده و مدیر تولید چندین اثر پرمخاطب پرده.",
+      "image": "/images/avatars/avatar-7.svg",
+      "birthYear": 1978,
+      "contentIds": [
+        "t-01",
+        "t-06",
+        "t-26",
+        "t-30"
+      ]
+    },
+    {
+      "id": "person-16",
+      "name": "نازنین بهرامی",
+      "role": "writer",
+      "biography": "نویسنده و کارگردان داستان‌های خانوادگی و عاشقانه.",
+      "image": "/images/avatars/avatar-8.svg",
+      "birthYear": 1990,
+      "contentIds": [
+        "t-04",
+        "t-14",
+        "t-28"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "u-01",
+      "name": "آرمین رضایی",
+      "email": "user1@pardeh.example",
+      "avatar": "/images/avatars/avatar-1.svg",
+      "status": "active",
+      "role": "admin",
+      "joinedAt": "2026-01-02T09:00:00.000Z",
+      "planId": "plan-premium",
+      "profiles": [
+        {
+          "id": "p-1-1",
+          "name": "آرمین",
+          "avatar": "/images/avatars/avatar-2.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-1-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-5.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 180,
+      "lastActive": "2026-12-26T10:30:00.000Z"
+    },
+    {
+      "id": "u-02",
+      "name": "سارا محمدی",
+      "email": "user2@pardeh.example",
+      "avatar": "/images/avatars/avatar-2.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-02-04T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-2-1",
+          "name": "سارا",
+          "avatar": "/images/avatars/avatar-3.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-2-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-6.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 317,
+      "lastActive": "2026-12-25T11:30:00.000Z"
+    },
+    {
+      "id": "u-03",
+      "name": "نیما کریمی",
+      "email": "user3@pardeh.example",
+      "avatar": "/images/avatars/avatar-3.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-03-06T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-3-1",
+          "name": "نیما",
+          "avatar": "/images/avatars/avatar-4.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-3-2",
+          "name": "کودکان",
+          "avatar": "/images/avatars/avatar-7.svg",
+          "kids": true,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 454,
+      "lastActive": "2026-12-24T12:30:00.000Z"
+    },
+    {
+      "id": "u-04",
+      "name": "هستی احمدی",
+      "email": "user4@pardeh.example",
+      "avatar": "/images/avatars/avatar-4.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-04-08T09:00:00.000Z",
+      "planId": "plan-premium",
+      "profiles": [
+        {
+          "id": "p-4-1",
+          "name": "هستی",
+          "avatar": "/images/avatars/avatar-5.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-4-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-8.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 591,
+      "lastActive": "2026-12-23T13:30:00.000Z"
+    },
+    {
+      "id": "u-05",
+      "name": "پویا مرادی",
+      "email": "user5@pardeh.example",
+      "avatar": "/images/avatars/avatar-5.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-05-10T09:00:00.000Z",
+      "planId": "plan-basic",
+      "profiles": [
+        {
+          "id": "p-5-1",
+          "name": "پویا",
+          "avatar": "/images/avatars/avatar-6.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-5-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-1.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 728,
+      "lastActive": "2026-12-22T14:30:00.000Z"
+    },
+    {
+      "id": "u-06",
+      "name": "نگار سلطانی",
+      "email": "user6@pardeh.example",
+      "avatar": "/images/avatars/avatar-6.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-06-12T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-6-1",
+          "name": "نگار",
+          "avatar": "/images/avatars/avatar-7.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-6-2",
+          "name": "کودکان",
+          "avatar": "/images/avatars/avatar-2.svg",
+          "kids": true,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 865,
+      "lastActive": "2026-12-21T15:30:00.000Z"
+    },
+    {
+      "id": "u-07",
+      "name": "رضا قاسمی",
+      "email": "user7@pardeh.example",
+      "avatar": "/images/avatars/avatar-7.svg",
+      "status": "suspended",
+      "role": "member",
+      "joinedAt": "2026-07-14T09:00:00.000Z",
+      "planId": "plan-premium",
+      "profiles": [
+        {
+          "id": "p-7-1",
+          "name": "رضا",
+          "avatar": "/images/avatars/avatar-8.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-7-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-3.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1002,
+      "lastActive": "2026-12-20T16:30:00.000Z"
+    },
+    {
+      "id": "u-08",
+      "name": "مریم حسینی",
+      "email": "user8@pardeh.example",
+      "avatar": "/images/avatars/avatar-8.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-08-16T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-8-1",
+          "name": "مریم",
+          "avatar": "/images/avatars/avatar-1.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-8-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-4.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1139,
+      "lastActive": "2026-12-19T17:30:00.000Z"
+    },
+    {
+      "id": "u-09",
+      "name": "کیانوش نادری",
+      "email": "user9@pardeh.example",
+      "avatar": "/images/avatars/avatar-1.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-09-18T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-9-1",
+          "name": "کیانوش",
+          "avatar": "/images/avatars/avatar-2.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-9-2",
+          "name": "کودکان",
+          "avatar": "/images/avatars/avatar-5.svg",
+          "kids": true,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1276,
+      "lastActive": "2026-12-26T18:30:00.000Z"
+    },
+    {
+      "id": "u-10",
+      "name": "الناز شریفی",
+      "email": "user10@pardeh.example",
+      "avatar": "/images/avatars/avatar-2.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-01-20T09:00:00.000Z",
+      "planId": "plan-basic",
+      "profiles": [
+        {
+          "id": "p-10-1",
+          "name": "الناز",
+          "avatar": "/images/avatars/avatar-3.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-10-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-6.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1413,
+      "lastActive": "2026-12-25T19:30:00.000Z"
+    },
+    {
+      "id": "u-11",
+      "name": "امید اکبری",
+      "email": "user11@pardeh.example",
+      "avatar": "/images/avatars/avatar-3.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-02-22T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-11-1",
+          "name": "امید",
+          "avatar": "/images/avatars/avatar-4.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-11-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-7.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1550,
+      "lastActive": "2026-12-24T10:30:00.000Z"
+    },
+    {
+      "id": "u-12",
+      "name": "ترانه یوسفی",
+      "email": "user12@pardeh.example",
+      "avatar": "/images/avatars/avatar-4.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-03-24T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-12-1",
+          "name": "ترانه",
+          "avatar": "/images/avatars/avatar-5.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-12-2",
+          "name": "کودکان",
+          "avatar": "/images/avatars/avatar-8.svg",
+          "kids": true,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1687,
+      "lastActive": "2026-12-23T11:30:00.000Z"
+    },
+    {
+      "id": "u-13",
+      "name": "سینا رحیمی",
+      "email": "user13@pardeh.example",
+      "avatar": "/images/avatars/avatar-5.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-04-26T09:00:00.000Z",
+      "planId": "plan-premium",
+      "profiles": [
+        {
+          "id": "p-13-1",
+          "name": "سینا",
+          "avatar": "/images/avatars/avatar-6.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-13-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-1.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1824,
+      "lastActive": "2026-12-22T12:30:00.000Z"
+    },
+    {
+      "id": "u-14",
+      "name": "آیدا صادقی",
+      "email": "user14@pardeh.example",
+      "avatar": "/images/avatars/avatar-6.svg",
+      "status": "suspended",
+      "role": "member",
+      "joinedAt": "2026-05-03T09:00:00.000Z",
+      "planId": "plan-standard",
+      "profiles": [
+        {
+          "id": "p-14-1",
+          "name": "آیدا",
+          "avatar": "/images/avatars/avatar-7.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-14-2",
+          "name": "پروفایل دوم",
+          "avatar": "/images/avatars/avatar-2.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 1961,
+      "lastActive": "2026-12-21T13:30:00.000Z"
+    },
+    {
+      "id": "u-15",
+      "name": "فرهاد امینی",
+      "email": "user15@pardeh.example",
+      "avatar": "/images/avatars/avatar-7.svg",
+      "status": "active",
+      "role": "member",
+      "joinedAt": "2026-06-05T09:00:00.000Z",
+      "planId": "plan-basic",
+      "profiles": [
+        {
+          "id": "p-15-1",
+          "name": "فرهاد",
+          "avatar": "/images/avatars/avatar-8.svg",
+          "kids": false,
+          "language": "fa",
+          "autoplay": true,
+          "quality": "auto",
+          "subtitles": true
+        },
+        {
+          "id": "p-15-2",
+          "name": "کودکان",
+          "avatar": "/images/avatars/avatar-3.svg",
+          "kids": true,
+          "language": "fa",
+          "autoplay": false,
+          "quality": "720p",
+          "subtitles": true
+        }
+      ],
+      "watchMinutes": 2098,
+      "lastActive": "2026-12-20T14:30:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "titleId": "t-01",
+      "userId": "u-02",
+      "rating": 5,
+      "text": "فضاسازی و بازی‌ها فوق‌العاده بود. تهرانِ این سریال دقیقاً همان شهری است که شب‌ها می‌شناسیم.",
+      "status": "approved",
+      "createdAt": "2026-12-24T18:20:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "titleId": "t-03",
+      "userId": "u-04",
+      "rating": 5,
+      "text": "برای یک اثر علمی‌تخیلی ایرانی واقعاً غافلگیرکننده بود. جلوه‌های ویژه در سطح جهانی.",
+      "status": "approved",
+      "createdAt": "2026-12-23T11:10:00.000Z"
+    },
+    {
+      "id": "rev-3",
+      "titleId": "t-21",
+      "userId": "u-07",
+      "rating": 4,
+      "text": "قصه کشش زیادی دارد، فقط قسمت‌های میانی کمی کند پیش می‌رود.",
+      "status": "pending",
+      "createdAt": "2026-12-25T09:15:00.000Z"
+    },
+    {
+      "id": "rev-4",
+      "titleId": "t-05",
+      "userId": "u-01",
+      "rating": 5,
+      "text": "کاوه یک حماسه واقعی است. موسیقی و طراحی صحنه را دوست داشتم.",
+      "status": "approved",
+      "createdAt": "2026-12-22T20:40:00.000Z"
+    },
+    {
+      "id": "rev-5",
+      "titleId": "t-24",
+      "userId": "u-09",
+      "rating": 5,
+      "text": "هر قسمت پایان‌بندی داشت که مجبور می‌شدم قسمت بعد را ببینم!",
+      "status": "approved",
+      "createdAt": "2026-12-25T22:05:00.000Z"
+    },
+    {
+      "id": "rev-6",
+      "titleId": "t-13",
+      "userId": "u-12",
+      "rating": 4,
+      "text": "داستان ساده اما دلنشین. بازی نقش‌های اصلی خیلی طبیعی بود.",
+      "status": "pending",
+      "createdAt": "2026-12-26T08:30:00.000Z"
+    },
+    {
+      "id": "rev-7",
+      "titleId": "t-17",
+      "userId": "u-06",
+      "rating": 2,
+      "text": "انتظار بیشتری داشتم. پایانش برای من قابل‌پیش‌بینی بود.",
+      "status": "rejected",
+      "createdAt": "2026-12-20T14:25:00.000Z"
+    },
+    {
+      "id": "rev-8",
+      "titleId": "t-22",
+      "userId": "u-10",
+      "rating": 5,
+      "text": "بهترین سریال جنایی امسال. بازی امیرحسین رستمی عالی بود.",
+      "status": "approved",
+      "createdAt": "2026-12-21T17:50:00.000Z"
+    },
+    {
+      "id": "rev-9",
+      "titleId": "t-19",
+      "userId": "u-14",
+      "rating": 4,
+      "text": "ایده موازی‌ها خیلی خوب اجرا شده بود، هرچند کمی پیچیده است.",
+      "status": "hidden",
+      "createdAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "rev-10",
+      "titleId": "t-28",
+      "userId": "u-03",
+      "rating": 5,
+      "text": "برای تماشای خانوادگی عالیه. حس خوبی بعد از دیدنش داشتم.",
+      "status": "approved",
+      "createdAt": "2026-12-18T19:35:00.000Z"
+    },
+    {
+      "id": "rev-11",
+      "titleId": "t-10",
+      "userId": "u-15",
+      "rating": 4,
+      "text": "موسیقی متن فوق‌العاده‌ای داشت و فضای معمایی‌اش را دوست داشتم.",
+      "status": "pending",
+      "createdAt": "2026-12-26T12:45:00.000Z"
+    },
+    {
+      "id": "rev-12",
+      "titleId": "t-26",
+      "userId": "u-08",
+      "rating": 5,
+      "text": "کارآگاه دقیقاً همان چیزی است که سریال ایرانی کم داشت.",
+      "status": "approved",
+      "createdAt": "2026-12-23T16:15:00.000Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-basic",
+      "name": "پایه",
+      "description": "برای شروع یک تجربه سینمایی",
+      "price": 149000,
+      "period": "monthly",
+      "quality": "720p",
+      "screens": 1,
+      "downloads": false,
+      "features": [
+        "تماشا روی یک دستگاه",
+        "کیفیت HD",
+        "زیرنویس فارسی",
+        "لغو در هر زمان"
+      ],
+      "popular": false,
+      "accent": "#7c8799"
+    },
+    {
+      "id": "plan-standard",
+      "name": "استاندارد",
+      "description": "محبوب‌ترین انتخاب خانواده‌ها",
+      "price": 249000,
+      "period": "monthly",
+      "quality": "1080p",
+      "screens": 2,
+      "downloads": true,
+      "features": [
+        "تماشا روی دو دستگاه هم‌زمان",
+        "کیفیت Full HD",
+        "دانلود آفلاین",
+        "صدای فراگیر",
+        "بدون تبلیغات"
+      ],
+      "popular": true,
+      "accent": "#f4b860"
+    },
+    {
+      "id": "plan-premium",
+      "name": "پریمیوم",
+      "description": "بالاترین کیفیت، بدون محدودیت",
+      "price": 399000,
+      "period": "monthly",
+      "quality": "4K HDR",
+      "screens": 4,
+      "downloads": true,
+      "features": [
+        "تماشا روی چهار دستگاه",
+        "کیفیت 4K HDR",
+        "دانلود نامحدود",
+        "صدای Dolby Atmos",
+        "دسترسی زودهنگام به اورجینال‌ها"
+      ],
+      "popular": false,
+      "accent": "#ff6b57"
+    },
+    {
+      "id": "plan-yearly",
+      "name": "سالانه پریمیوم",
+      "description": "دو ماه هدیه، یک سال تماشای بی‌وقفه",
+      "price": 3990000,
+      "period": "yearly",
+      "quality": "4K HDR",
+      "screens": 4,
+      "downloads": true,
+      "features": [
+        "همه امکانات پریمیوم",
+        "۲ ماه رایگان",
+        "قیمت ثابت یک‌ساله",
+        "پشتیبانی ویژه"
+      ],
+      "popular": false,
+      "accent": "#8b7cf6"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "sub-01",
+      "userId": "u-01",
+      "planId": "plan-basic",
+      "status": "active",
+      "startedAt": "2026-02-03",
+      "expiresAt": "2027-01-05",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-02",
+      "userId": "u-02",
+      "planId": "plan-standard",
+      "status": "active",
+      "startedAt": "2026-03-04",
+      "expiresAt": "2027-02-06",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-03",
+      "userId": "u-03",
+      "planId": "plan-premium",
+      "status": "trial",
+      "startedAt": "2026-04-05",
+      "expiresAt": "2027-03-07",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-04",
+      "userId": "u-04",
+      "planId": "plan-basic",
+      "status": "active",
+      "startedAt": "2026-05-06",
+      "expiresAt": "2027-04-08",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-05",
+      "userId": "u-05",
+      "planId": "plan-standard",
+      "status": "active",
+      "startedAt": "2026-06-07",
+      "expiresAt": "2027-05-09",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-06",
+      "userId": "u-06",
+      "planId": "plan-premium",
+      "status": "expired",
+      "startedAt": "2026-07-08",
+      "expiresAt": "2026-11-30",
+      "autoRenew": false
+    },
+    {
+      "id": "sub-07",
+      "userId": "u-07",
+      "planId": "plan-basic",
+      "status": "active",
+      "startedAt": "2026-08-09",
+      "expiresAt": "2027-07-11",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-08",
+      "userId": "u-08",
+      "planId": "plan-standard",
+      "status": "active",
+      "startedAt": "2026-09-10",
+      "expiresAt": "2027-08-12",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-09",
+      "userId": "u-09",
+      "planId": "plan-premium",
+      "status": "active",
+      "startedAt": "2026-10-11",
+      "expiresAt": "2027-09-13",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-10",
+      "userId": "u-10",
+      "planId": "plan-basic",
+      "status": "active",
+      "startedAt": "2026-02-12",
+      "expiresAt": "2027-01-14",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-11",
+      "userId": "u-11",
+      "planId": "plan-standard",
+      "status": "active",
+      "startedAt": "2026-03-13",
+      "expiresAt": "2027-02-15",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-12",
+      "userId": "u-12",
+      "planId": "plan-premium",
+      "status": "cancelled",
+      "startedAt": "2026-04-14",
+      "expiresAt": "2027-03-16",
+      "autoRenew": false
+    },
+    {
+      "id": "sub-13",
+      "userId": "u-13",
+      "planId": "plan-basic",
+      "status": "active",
+      "startedAt": "2026-05-15",
+      "expiresAt": "2027-04-17",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-14",
+      "userId": "u-14",
+      "planId": "plan-standard",
+      "status": "active",
+      "startedAt": "2026-06-16",
+      "expiresAt": "2027-05-18",
+      "autoRenew": true
+    },
+    {
+      "id": "sub-15",
+      "userId": "u-15",
+      "planId": "plan-premium",
+      "status": "active",
+      "startedAt": "2026-07-17",
+      "expiresAt": "2027-06-19",
+      "autoRenew": true
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "title": "سیگنال از امروز در دسترس است",
+      "description": "همه قسمت‌های سریال اورجینال جدید پرده را همین حالا تماشا کنید.",
+      "audience": "all",
+      "status": "sent",
+      "scheduledAt": "2026-12-25T18:00:00.000Z",
+      "createdAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "id": "notif-2",
+      "title": "آخر هفته، سه فیلم پیشنهادی",
+      "description": "مجموعه تازه پیشنهاد آخر هفته با ۶ عنوان منتخب منتشر شد.",
+      "audience": "subscribers",
+      "status": "sent",
+      "scheduledAt": "2026-12-24T12:00:00.000Z",
+      "createdAt": "2026-12-23T09:00:00.000Z"
+    },
+    {
+      "id": "notif-3",
+      "title": "یادآوری پایان اشتراک",
+      "description": "اشتراک شما تا سه روز دیگر به پایان می‌رسد. برای تمدید برنامه‌ریزی کنید.",
+      "audience": "subscribers",
+      "status": "scheduled",
+      "scheduledAt": "2026-12-28T09:00:00.000Z",
+      "createdAt": "2026-12-26T08:00:00.000Z"
+    },
+    {
+      "id": "notif-4",
+      "title": "عرضه ویژه سال نو",
+      "description": "با کد NOWRUZ از تخفیف ویژه اشتراک سالانه بهره‌مند شوید.",
+      "audience": "all",
+      "status": "draft",
+      "scheduledAt": "2027-03-18T09:00:00.000Z",
+      "createdAt": "2026-12-26T11:30:00.000Z"
+    },
+    {
+      "id": "notif-5",
+      "title": "تازه‌ها برای کوچک‌ترها",
+      "description": "مجموعه جدید انیمیشن و برنامه‌های کودکانه به پرده اضافه شد.",
+      "audience": "kids",
+      "status": "sent",
+      "scheduledAt": "2026-12-20T10:00:00.000Z",
+      "createdAt": "2026-12-19T15:00:00.000Z"
+    },
+    {
+      "id": "notif-6",
+      "title": "به پرده خوش آمدید",
+      "description": "راهنمای شروع تماشا و معرفی اورجینال‌های پرده.",
+      "audience": "new-users",
+      "status": "scheduled",
+      "scheduledAt": "2026-12-30T08:00:00.000Z",
+      "createdAt": "2026-12-26T13:00:00.000Z"
+    }
+  ],
+  "settings": {
+    "brandName": "پرده",
+    "tagline": "دنیای قصه‌ها، یک پرده بالاتر",
+    "supportEmail": "hello@pardeh.example",
+    "defaultLanguage": "fa",
+    "defaultTheme": "dark",
+    "adminName": "مدیر پرده",
+    "adminEmail": "admin@pardeh.example",
+    "defaultQuality": "4K HDR",
+    "autoplay": true,
+    "subtitles": true,
+    "seoTitle": "پرده | تماشای آنلاین فیلم و سریال",
+    "seoDescription": "پلتفرم تماشای آنلاین فیلم و سریال با تجربه‌ای سینمایی و فارسی.",
+    "homepageSections": [
+      {
+        "id": "continue",
+        "label": "ادامه تماشا",
+        "visible": true
+      },
+      {
+        "id": "trending",
+        "label": "داغ‌ترین‌ها",
+        "visible": true
+      },
+      {
+        "id": "movies",
+        "label": "فیلم‌های محبوب",
+        "visible": true
+      },
+      {
+        "id": "series",
+        "label": "سریال‌های محبوب",
+        "visible": true
+      },
+      {
+        "id": "recent",
+        "label": "تازه‌ها",
+        "visible": true
+      },
+      {
+        "id": "recommended",
+        "label": "پیشنهاد پرده",
+        "visible": true
+      },
+      {
+        "id": "exclusive",
+        "label": "پرده اورجینال",
+        "visible": true
+      },
+      {
+        "id": "collections",
+        "label": "مجموعه‌های منتخب",
+        "visible": true
+      }
+    ],
+    "notifications": {
+      "email": true,
+      "push": true,
+      "product": false
+    }
+  }
+}
