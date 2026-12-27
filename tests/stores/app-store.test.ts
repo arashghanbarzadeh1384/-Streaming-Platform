@@ -9,6 +9,30 @@ describe("app store", () => {
     store().resetDemoData();
   });
 
+  it("hydrates the catalog from an API snapshot and tracks local edits", () => {
+    expect(store().catalogSource).toBe("mock");
+    expect(store().catalogDirty).toBe(false);
+
+    store().hydrateCatalog({
+      titles: [seedTitles[0]],
+      genres: [],
+      categories: [],
+      collections: [],
+    });
+
+    expect(store().titles).toHaveLength(1);
+    expect(store().catalogSource).toBe("api");
+    expect(store().catalogDirty).toBe(false);
+    expect(store().catalogSyncedAt).toBeTruthy();
+
+    store().upsertTitle(seedTitles[1]);
+    expect(store().catalogDirty).toBe(true);
+
+    store().resetDemoData();
+    expect(store().catalogSource).toBe("mock");
+    expect(store().catalogDirty).toBe(false);
+  });
+
   it("adds and removes watchlist items and persists the result", () => {
     expect(store().watchlist).not.toContain("t-02");
     store().toggleWatchlist("t-02");

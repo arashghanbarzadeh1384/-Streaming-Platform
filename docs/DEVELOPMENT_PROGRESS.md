@@ -68,10 +68,47 @@ Base: `2f611dd first commit`
 Results: `tsc` clean, `oxlint` clean, 28 unit tests pass, 12 e2e tests pass,
 `nest build` succeeds.
 
+### 6 -- Frontend integration (BFF + typed API client + catalog hydration)
+
+- `src/app/api/v1/[...path]/route.ts`: same-origin Backend-for-Frontend proxy
+  that forwards method, query, body, cookies, `origin`, `x-csrf-token`,
+  `x-request-id` and `idempotency-key` to the NestJS API and preserves the
+  upstream `Set-Cookie` chain. The browser never needs the backend hostname.
+- `src/lib/api/client.ts`: typed browser client (same-origin, `credentials:
+  include`) that attaches the double-submit CSRF header, unwraps the
+  `{ success, data }` envelope, normalizes failures to `ApiError`, and
+  refreshes the access token once on `401`. Tokens are never kept in JS storage.
+- `src/lib/api/server.ts` + `src/services/api/server-catalog-service.ts`:
+  server-only fetch helpers used by Server Components / `generateMetadata`,
+  with a bundled-demo fallback so builds and static rendering never depend on a
+  running API.
+- `src/services/api/catalog-service.ts`: `CatalogService` adapter over the API
+  that transparently falls back to the mock service, plus
+  `fetchCatalogSnapshot()` for store hydration.
+- Store: added `catalogSource`, `catalogSyncedAt` and `catalogDirty`. A `set`
+  wrapper marks the catalog dirty on any local CRUD; `useCatalogSync()` hydrates
+  the store from the API on load but skips when local edits exist, so admin work
+  is never silently overwritten. A "catalog source" card in admin settings
+  exposes manual sync and demo reset.
+- Data-source mode via `NEXT_PUBLIC_API_MODE` (`auto` | `mock` | `api`) and the
+  server-side `API_URL`; see `.env.example`.
+- Added tests for the client (unwrap, error mapping, CSRF header, refresh-once)
+  and the catalog adapter (mapping, fallback, snapshot). Scoped root Vitest to
+  `tests/**` and excluded `backend/**` from the frontend ESLint config.
+
+Verified: root `tsc --noEmit` clean, `eslint` clean, 28 Vitest tests pass,
+`next build` succeeds, and the BFF proxy served `/api/v1/catalog/home`,
+paginated `/api/v1/titles`, and a `404` error envelope from the live Nest API
+while `/title/[slug]` rendered with API-backed metadata.
+
 ## Known limitations / outstanding
 
-- Frontend integration (typed API client + Next BFF proxy + wiring pages) is
-  the remaining milestone and is in progress.
+- Public catalog reads are API-backed; the remaining incremental work is to move
+  auth, profiles, watchlist/progress, subscriptions/checkout and the admin CRUD
+  screens from the local Zustand store onto the typed client (the plumbing is in
+  place, only the per-screen wiring remains).
+- The admin CRUD demo still writes to the persisted local store, not the API;
+  use the catalog-source card to sync or reset.
 - E2E tests are gated behind `RUN_E2E=true` because they need the Docker stack.
 - Media processing requires FFmpeg in the worker image (added in the Dockerfile).
 - No licensed content/DRM; playback returns clearly-labelled demo assets.

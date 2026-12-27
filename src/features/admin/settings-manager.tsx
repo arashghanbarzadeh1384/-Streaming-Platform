@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowDown, ArrowUp, Globe2, MoonStar, Palette, RotateCcw, Save, Search, Settings2, ShieldCheck, SlidersHorizontal, UserRound } from "lucide-react";
+import { ArrowDown, ArrowUp, CloudDownload, Globe2, MoonStar, Palette, RotateCcw, Save, Search, Settings2, ShieldCheck, SlidersHorizontal, UserRound } from "lucide-react";
 import { toast } from "sonner";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
@@ -14,6 +14,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ConfirmDialog } from "@/components/shared/confirm-dialog";
 import { ThemeToggle } from "@/components/shared/theme-toggle";
 import { AdminPageHeader } from "@/components/admin/admin-page-header";
+import { CatalogSourceCard } from "@/components/admin/catalog-source-card";
 import { FormField } from "@/components/admin/form-field";
 import { FormSection } from "@/components/admin/form-section";
 import { defaultSettings } from "@/data/mock/admin";
@@ -96,6 +97,7 @@ function SettingsForm({ initialSettings }: { initialSettings: AdminSettings }) {
 
       <Tabs defaultValue="general">
         <TabsList className="h-auto w-full justify-start overflow-x-auto p-1 sm:w-auto">
+          <TabsTrigger value="source"><CloudDownload /> منبع کاتالوگ</TabsTrigger>
           <TabsTrigger value="general"><Settings2 /> عمومی</TabsTrigger>
           <TabsTrigger value="appearance"><Palette /> ظاهر و صفحه اصلی</TabsTrigger>
           <TabsTrigger value="seo"><Search /> سئو</TabsTrigger>
@@ -135,6 +137,10 @@ function SettingsForm({ initialSettings }: { initialSettings: AdminSettings }) {
               </div>
             </FormSection>
           </div>
+        </TabsContent>
+
+        <TabsContent value="source">
+          <CatalogSourceCard />
         </TabsContent>
 
         <TabsContent value="appearance">

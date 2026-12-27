@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The NestJS backend and its generated/build output have their own toolchain
+    // (oxlint) and must not be linted by the frontend ESLint config.
+    "backend/**",
+    "coverage/**",
+    "node_modules/**",
   ]),
 ]);
 

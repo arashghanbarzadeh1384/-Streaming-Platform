@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { TitleDetail } from "@/features/catalog/title-detail";
-import { mockCatalogService } from "@/services/mock/catalog-service";
+import { getTitleBySlugServer } from "@/services/api/server-catalog-service";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const title = await mockCatalogService.getTitleBySlug(slug);
+  const title = await getTitleBySlugServer(slug);
   if (!title) return { title: "جزئیات عنوان" };
   return {
     title: title.title,

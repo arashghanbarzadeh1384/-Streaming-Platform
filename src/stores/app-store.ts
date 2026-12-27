@@ -30,6 +30,7 @@ import type {
   UserProfile,
   WatchProgress,
 } from "@/types";
+import type { CatalogSnapshot } from "@/services/api/catalog-service";
 import { createId } from "@/lib/utils";
 
 function clone<T>(value: T): T {
@@ -63,6 +64,14 @@ interface AppState {
   currentProfileId: string;
   searchHistory: string[];
   selectedPlanId: string | null;
+  /** Where the current catalog data came from. */
+  catalogSource: "mock" | "api";
+  catalogSyncedAt: string | null;
+  /** True once an admin action has locally modified the catalog. */
+  catalogDirty: boolean;
+  hydrateCatalog: (snapshot: CatalogSnapshot) => void;
+  setCatalogSource: (source: "mock" | "api") => void;
+  markCatalogSynced: () => void;
   toggleWatchlist: (titleId: string) => void;
   updateProgress: (progress: Omit<WatchProgress, "updatedAt">) => void;
   removeProgress: (titleId: string) => void;
@@ -147,7 +156,19 @@ const seedState = () => ({
   currentProfileId: "profile-1",
   searchHistory: ["تهران نیمه‌شب", "علمی تخیلی", "سریال جنایی"],
   selectedPlanId: null as string | null,
+  catalogSource: "mock" as "mock" | "api",
+  catalogSyncedAt: null as string | null,
+  catalogDirty: false,
 });
+
+const CATALOG_KEYS = ["titles", "genres", "categories", "collections"] as const;
+
+function withCatalogDirty(partial: Record<string, unknown>) {
+  if (!partial || typeof partial !== "object") return partial;
+  if ("catalogDirty" in partial) return partial;
+  if (CATALOG_KEYS.some((key) => key in partial)) return { ...partial, catalogDirty: true };
+  return partial;
+}
 
 function updateTitle(titles: Title[], titleId: string, updater: (title: Title) => Title) {
   return titles.map((title) => (title.id === titleId ? updater(title) : title));
@@ -155,8 +176,31 @@ function updateTitle(titles: Title[], titleId: string, updater: (title: Title) =
 
 export const useAppStore = create<AppState>()(
   persist(
-    (set) => ({
-      ...seedState(),
+    (rawSet) => {
+      type SetState = (
+        partial: Partial<AppState> | ((state: AppState) => Partial<AppState>),
+        replace?: boolean,
+      ) => void;
+      const set: SetState = (partial, replace) =>
+        (rawSet as unknown as SetState)(
+          (state) => withCatalogDirty(typeof partial === "function" ? partial(state) : partial) as Partial<AppState>,
+          replace,
+        );
+
+      return {
+        ...seedState(),
+      hydrateCatalog: (snapshot) =>
+        set({
+          titles: snapshot.titles,
+          genres: snapshot.genres,
+          categories: snapshot.categories,
+          collections: snapshot.collections,
+          catalogSource: "api",
+          catalogSyncedAt: new Date().toISOString(),
+          catalogDirty: false,
+        }),
+      setCatalogSource: (source) => set({ catalogSource: source }),
+      markCatalogSynced: () => set({ catalogSyncedAt: new Date().toISOString() }),
       toggleWatchlist: (titleId) =>
         set((state) => ({
           watchlist: state.watchlist.includes(titleId)
@@ -360,14 +404,15 @@ export const useAppStore = create<AppState>()(
         })),
       resetDemoData: () => {
         const fresh = seedState();
-        set(fresh);
+        set({ ...fresh, catalogDirty: false });
         try {
           window.localStorage.removeItem("pardeh-app-store");
         } catch {
           // Storage may be disabled; the in-memory reset still succeeds.
         }
       },
-    }),
+      };
+    },
     {
       name: "pardeh-app-store",
       version: 1,
@@ -393,6 +438,9 @@ export const useAppStore = create<AppState>()(
         currentProfileId: state.currentProfileId,
         searchHistory: state.searchHistory,
         selectedPlanId: state.selectedPlanId,
+        catalogSource: state.catalogSource,
+        catalogSyncedAt: state.catalogSyncedAt,
+        catalogDirty: state.catalogDirty,
       }),
     },
   ),
