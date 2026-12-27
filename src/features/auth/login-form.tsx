@@ -13,21 +13,50 @@ import { Input, Label } from "@/components/ui/input";
 import { PasswordInput } from "@/features/auth/password-input";
 import { useAppStore } from "@/stores/app-store";
 import { sleep } from "@/lib/utils";
+import { isApiEnabled } from "@/lib/api/config";
+import { ApiError } from "@/lib/api/types";
+import { apiAuthService } from "@/services/api/auth-service";
+import { toSessionSnapshot } from "@/services/api/session-mapper";
 import { loginSchema, type LoginValues } from "@/lib/validations/auth";
 
 export function LoginForm() {
   const router = useRouter();
   const login = useAppStore((state) => state.login);
+  const setSession = useAppStore((state) => state.setSession);
   const [loading, setLoading] = useState(false);
   const [formError, setFormError] = useState("");
   const { register, handleSubmit, control, formState: { errors } } = useForm<LoginValues>({
     resolver: zodResolver(loginSchema),
-    defaultValues: { email: "armin@pardeh.example", password: "Pardeh@1234", remember: true },
+    defaultValues: { email: "user1@pardeh.example", password: "Pardeh@1234", remember: true },
   });
 
   async function onSubmit(values: LoginValues) {
     setLoading(true);
     setFormError("");
+
+    if (isApiEnabled()) {
+      try {
+        const user = await apiAuthService.login({
+          email: values.email,
+          password: values.password,
+          rememberMe: values.remember,
+        });
+        const snapshot = toSessionSnapshot(user);
+        setSession(snapshot);
+        toast.success("خوش آمدید! ورود با موفقیت انجام شد.");
+        setLoading(false);
+        router.push(snapshot.role === "admin" ? "/admin" : "/profiles");
+        return;
+      } catch (error) {
+        if (error instanceof ApiError && (error.status === 401 || error.status === 400 || error.status === 429)) {
+          setFormError(error.message);
+          setLoading(false);
+          return;
+        }
+        // The API is unreachable: fall back to the offline demo login below.
+      }
+    }
+
     await sleep(700);
     if (values.email.toLowerCase().startsWith("blocked")) {
       setFormError("این حساب نمایشی معلق شده است. با ایمیل دیگری تلاش کنید.");

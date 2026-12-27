@@ -36,6 +36,16 @@ export const envSchema = z.object({
   ADMIN_BOOTSTRAP_EMAIL: z.string().email().optional(),
   ADMIN_BOOTSTRAP_PASSWORD: z.string().min(12).optional(),
   SEED_DEMO_PASSWORD: z.string().min(8).default('Pardeh@1234'),
+  TMDB_READ_ACCESS_TOKEN: z.string().optional(),
+  TMDB_API_KEY: z.string().optional(),
+  TMDB_BASE_URL: z.string().url().default('https://api.themoviedb.org/3'),
+  TMDB_IMAGE_BASE_URL: z.string().url().default('https://image.tmdb.org/t/p'),
+  TMDB_LANGUAGE: z.string().default('fa-IR'),
+  TMDB_FALLBACK_LANGUAGE: z.string().default('en-US'),
+  TMDB_REGION: z.string().default('IR'),
+  TMDB_CACHE_TTL_SECONDS: z.coerce.number().int().min(0).max(86_400).default(300),
+  TMDB_TIMEOUT_MS: z.coerce.number().int().min(500).max(60_000).default(8000),
+  TMDB_MAX_RETRIES: z.coerce.number().int().min(0).max(5).default(2),
 });
 
 export type AppEnv = z.infer<typeof envSchema>;

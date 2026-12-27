@@ -135,7 +135,7 @@ export function TitleDetail({ slug }: { slug: string }) {
               </div>
               <div className="mt-7 flex flex-wrap items-center gap-2.5">
                 <Button asChild size="lg"><Link href={`/watch/${item.id}`}><Play className="fill-current" /> {item.type === "series" ? "پخش قسمت اول" : "تماشای فیلم"}</Link></Button>
-                <TrailerModal title={item.title} />
+                <TrailerModal title={item.title} src={item.trailerUrl} />
                 <Button variant="glass" size="lg" onClick={toggleList}>{saved ? <Check className="text-primary" /> : <Plus />} {saved ? "در لیست من" : "افزودن به لیست"}</Button>
                 <div className="flex items-center rounded-lg border border-white/15 bg-black/35 backdrop-blur-md">
                   <Button variant="ghost" size="icon" onClick={() => react("like")} className={cn("rounded-e-none text-white/75 hover:bg-white/10 hover:text-white", likes[item.id] === "like" && "text-primary")} aria-label="پسندیدن"><ThumbsUp /></Button>

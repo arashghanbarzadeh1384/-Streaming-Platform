@@ -194,6 +194,7 @@ export class PlaybackService {
     const videoAsset = title.mediaAssets[0];
     let playbackUrl = episode?.sourceUrl ?? title.trailerUrl ?? null;
     let isDemoAsset = true;
+    let qualities: string[] = ['auto'];
     if (videoAsset) {
       const file = videoAsset.files[0];
       const rendition = file?.renditions[0];
@@ -205,6 +206,16 @@ export class PlaybackService {
             disposition: 'inline',
           });
           isDemoAsset = false;
+          // Only advertise renditions that were actually produced for this asset.
+          const resolutions = new Set<string>();
+          for (const asset of title.mediaAssets) {
+            for (const assetFile of asset.files) {
+              for (const assetRendition of assetFile.renditions) {
+                resolutions.add(assetRendition.resolution);
+              }
+            }
+          }
+          qualities = ['auto', ...resolutions];
         } catch {
           playbackUrl = episode?.sourceUrl ?? title.trailerUrl ?? null;
         }
@@ -226,7 +237,7 @@ export class PlaybackService {
       playbackUrl,
       isDemoAsset,
       drm: null,
-      qualities: ['auto', '1080p', '720p', '480p'],
+      qualities,
       subtitles: title.subtitles.map((track) => ({ language: track.language, label: track.label, default: track.isDefault })),
       audioTracks: title.audioTracks.map((track) => ({ language: track.language, label: track.label, default: track.isDefault })),
       expiresIn: 600,

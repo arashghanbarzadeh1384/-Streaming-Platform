@@ -204,6 +204,11 @@ See [`backend/.env.example`](backend/.env.example) for the full list. Key values
 | `SEED_DEMO_PASSWORD` | Shared password for seeded demo users |
 | `CORS_ORIGINS` | Allowed frontend origins (default `http://localhost:3000`) |
 | `S3_*` | MinIO/S3 storage configuration |
+| `TMDB_READ_ACCESS_TOKEN` | Optional TMDB v4 read token (server-side only). Enables the `/tmdb` proxy + admin import. |
+| `TMDB_API_KEY` | Optional TMDB v3 key fallback when no read token is set |
+| `TMDB_LANGUAGE` / `TMDB_FALLBACK_LANGUAGE` | Localization (`fa-IR` primary, `en-US` fallback) |
+| `TMDB_REGION` | Region used for popular movies (default `IR`) |
+| `TMDB_CACHE_TTL_SECONDS` / `TMDB_TIMEOUT_MS` / `TMDB_MAX_RETRIES` | In-memory cache, timeout and retry policy |
 
 `validateEnv` fails fast at boot if anything is missing or invalid. **Never commit `.env`.**
 
@@ -215,10 +220,82 @@ Seeded users share `SEED_DEMO_PASSWORD` (default `Pardeh@1234`).
 
 | Role | Email | Password |
 | --- | --- | --- |
-| Member | `armin@pardeh.example` | `SEED_DEMO_PASSWORD` |
+| Member | `user1@pardeh.example` | `SEED_DEMO_PASSWORD` |
 | Admin | `admin@pardeh.example` | `ADMIN_BOOTSTRAP_PASSWORD` |
 
 If you change `ADMIN_BOOTSTRAP_PASSWORD`, re-run the seed so the stored hash matches.
+
+---
+
+## Real video playback (MP4)
+
+The storefront player is wired to the backend; it never hardcodes a media URL.
+
+1. The visitor signs in at `/login` (real `POST /auth/login`); the app then loads
+   their real profiles from the backend and stores real profile ids in the client state.
+2. Opening `/watch/[id]` (optionally `?episode=<episodeId>`) calls `POST /playback/start`
+   with the active `profileId`, `titleId` and — for series — `episodeId`.
+3. The backend authorizes the request (published title, availability window, age
+   restriction, active subscription, simultaneous-stream limit), opens a `PlaybackSession`,
+   and returns the real `playbackUrl` (a signed object-storage URL when a processed
+   `MediaAsset` exists, otherwise the stored `Episode.sourceUrl` / `Title.trailerUrl`).
+4. The `<video>` element plays that URL. Progress is reported every ~10s, on pause, on
+   end, and on unload via `PATCH /playback/:sessionId/progress`; the session is closed
+   with `POST /playback/:sessionId/end`.
+5. On the next open, `GET /watch-progress?profileId=` supplies the resume position.
+
+Seeded titles ship with a legal, clearly-labelled demo MP4 (`Episode.sourceUrl` /
+`Title.trailerUrl` in `backend/prisma/demo-data.json`), so playback works out of the box.
+Subtitles, extra audio tracks and quality switching are only shown when the backend
+actually returns them; they are hidden otherwise (no decorative controls).
+
+### Testing playback manually
+
+```bash
+# 1. infra + backend + seed (see Quick Start)
+npm run infra
+npm run backend                 # API + worker on :4000
+# 2. frontend
+npm run dev                     # http://localhost:3000
+```
+
+Then: open `http://localhost:3000/login` → sign in as `user1@pardeh.example` →
+pick a profile → open any title → **Play**. Use the timeline, pause/resume, then
+leave and re-open the title to confirm "continue watching" resumes from the last position.
+
+To serve a real (non-demo) asset, upload an MP4 through the media API; the worker
+transcodes it to HLS renditions in MinIO and `playback/start` will return a signed
+URL for it (see `backend/README.md`). MP4 playback is the priority for this portfolio.
+
+---
+
+## TMDB integration
+
+TMDB metadata is proxied by the NestJS backend so the browser never receives the
+TMDB token. Set `TMDB_READ_ACCESS_TOKEN` (or `TMDB_API_KEY`) in `backend/.env`;
+the app still boots without it, and `/tmdb` endpoints return a clear
+`TMDB_NOT_CONFIGURED` error until it is set.
+
+- **Public proxy endpoints** (`/api/v1/tmdb/*`): popular movies/TV, trending,
+  genres, multi-search, movie/TV details, season details and episode details.
+  Responses are normalized to Pardeh DTOs with full `image.tmdb.org` poster,
+  backdrop and still URLs. Persian (`fa-IR`) is requested first and English
+  (`en-US`) is used automatically when no Persian translation exists.
+- **Admin discovery UI**: `/admin/tmdb` lets an admin browse/search TMDB content
+  and import a movie or series (with selectable seasons) into the local catalog.
+- **Idempotent import**: `POST /api/v1/admin/tmdb/import` maps TMDB data onto the
+  existing `Title` / `Movie` / `Series` / `Season` / `Episode` models using the
+  deterministic slug `tmdb-movie-<id>` / `tmdb-tv-<id>`. Re-importing updates the
+  same record instead of creating duplicates. No Prisma migration is required.
+- **Safety**: imports are `DRAFT` by default (toggle "publish" in the dialog to
+  publish immediately), never overwrite existing episode video sources, and do
+  not set YouTube trailer URLs as direct playback sources. Upload the actual
+  video through the media pipeline before playing an imported title.
+- **Resilience**: responses are cached in memory (default 300s), requests are
+  throttled and retried on `429`/`5xx` (honoring `Retry-After`), and public
+  routes are rate-limited per client.
+
+See `backend/README.md` for endpoint details and manual verification steps.
 
 ---
 
@@ -327,8 +404,10 @@ Selected endpoints:
 | Auth | `POST /auth/register`, `POST /auth/login`, `POST /auth/refresh`, `POST /auth/logout`, `GET /auth/me` |
 | Catalog | `GET /catalog/home`, `GET /titles`, `GET /titles/:slug`, `GET /titles/:id/related`, `GET /search`, `GET /catalog/genres`, `GET /catalog/categories`, `GET /catalog/collections` |
 | Engagement | watchlist, watch progress, reactions, reviews |
-| Playback | `POST /playback/start`, progress/end reporting |
+| Playback | `POST /playback/start`, `POST /playback/:episodeId/start`, `PATCH /playback/:sessionId/progress`, `POST /playback/:sessionId/end`, `GET /playback/sessions/:sessionId`, `GET /watch-progress` |
 | Subscriptions | `GET /plans`, checkout, mock payment confirmation |
+| TMDB (proxy) | `GET /tmdb/movies/popular`, `GET /tmdb/tv/popular`, `GET /tmdb/trending`, `GET /tmdb/genres`, `GET /tmdb/search`, `GET /tmdb/movies/:id`, `GET /tmdb/tv/:id`, `GET /tmdb/tv/:id/seasons/:seasonNumber`, `GET /tmdb/tv/:id/seasons/:seasonNumber/episodes/:episodeNumber` |
+| Admin TMDB | `POST /admin/tmdb/import` |
 | Admin | `/admin/titles`, `/admin/series`, `/admin/categories`, `/admin/genres`, `/admin/collections`, `/admin/people`, `/admin/users`, `/admin/subscriptions`, `/admin/reviews`, `/admin/notifications`, `/admin/analytics/*`, `/admin/settings` |
 
 The frontend calls these through the BFF at `/api/v1/*`.
@@ -371,14 +450,16 @@ playback authorization.
 - Catalog and admin CRUD, watchlist/progress/reviews, subscription lifecycle with
   entitlements, playback authorization, storage abstraction, queues, analytics,
   audit logging and health checks.
+- Storefront playback: the player requests a real `PlaybackSession` from the backend,
+  plays the returned URL, and persists watch progress server-side (continue watching).
 
 **Simulated / demo-only**
 
 - **Payments** — a `MockPaymentProvider` signs checkout tokens and webhooks with HMAC;
   subscriptions only activate on verified confirmation. No money moves.
 - **Email** — captured by Mailpit locally; no third-party provider is configured.
-- **Video / DRM** — playback returns clearly-labelled public demo assets. No licensed
-  content, DRM, transcoding or adaptive bitrate.
+- **Video / DRM** — playback is wired end-to-end, but the seeded catalog uses a clearly
+  labelled public demo MP4. No licensed content, DRM, CDN or adaptive bitrate.
 - **Ratings, view counts, watch hours and analytics** — seeded demo data.
 - **Image upload previews** — local browser previews (plus presigned upload plumbing
   in the backend); no production CDN.
@@ -389,6 +470,8 @@ Do not treat this as production payment, DRM or distribution infrastructure.
 
 ## Roadmap
 
+- ~~Wire the storefront player to the playback API (real `PlaybackSession` + server-side progress).~~ ✅ done
+- Add HLS playback (`hls.js`) for browsers without native HLS support once real renditions are served.
 - Move auth, profiles, watchlist/progress, subscriptions/checkout and admin CRUD
   screens from the local store onto the typed API client (plumbing is in place).
 - Wire the media processing pipeline end-to-end with FFmpeg/HLS on real uploads.

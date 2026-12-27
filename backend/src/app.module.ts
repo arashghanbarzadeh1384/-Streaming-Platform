@@ -28,6 +28,7 @@ import { PlaybackModule } from './modules/playback/playback.module.js';
 import { ProfilesModule } from './modules/profiles/profiles.module.js';
 import { SettingsModule } from './modules/settings/settings.module.js';
 import { SubscriptionsModule } from './modules/subscriptions/subscriptions.module.js';
+import { TmdbModule } from './modules/tmdb/tmdb.module.js';
 
 @Module({
   imports: [
@@ -56,6 +57,7 @@ import { SubscriptionsModule } from './modules/subscriptions/subscriptions.modul
     AnalyticsModule,
     SettingsModule,
     AuditModule,
+    TmdbModule,
     HealthModule,
   ],
   controllers: [AppController],

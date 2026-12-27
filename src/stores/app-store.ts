@@ -79,6 +79,14 @@ interface AppState {
   setLike: (titleId: string, value: "like" | "dislike") => void;
   login: (email: string, name?: string) => void;
   logout: () => void;
+  /** Applies a real (or unauthenticated) backend session, replacing mock auth/profiles when present. */
+  setSession: (session: {
+    isAuthenticated: boolean;
+    name: string;
+    email: string;
+    role: "member" | "admin";
+    profiles?: UserProfile[];
+  }) => void;
   setProfile: (profileId: string) => void;
   addProfile: (profile: Omit<UserProfile, "id">) => void;
   updateProfile: (profile: UserProfile) => void;
@@ -233,6 +241,21 @@ export const useAppStore = create<AppState>()(
           },
         }),
       logout: () => set({ auth: { isAuthenticated: false, name: "", email: "", role: "member" } }),
+      setSession: (session) =>
+        set((state) => {
+          const profiles = session.profiles && session.profiles.length > 0 ? session.profiles : state.profiles;
+          const stillValid = profiles.some((profile) => profile.id === state.currentProfileId);
+          return {
+            auth: {
+              isAuthenticated: session.isAuthenticated,
+              name: session.name,
+              email: session.email,
+              role: session.role,
+            },
+            profiles,
+            currentProfileId: stillValid ? state.currentProfileId : (profiles[0]?.id ?? state.currentProfileId),
+          };
+        }),
       setProfile: (profileId) => set({ currentProfileId: profileId }),
       addProfile: (profile) =>
         set((state) => ({ profiles: [...state.profiles, { ...profile, id: createId("profile") }] })),

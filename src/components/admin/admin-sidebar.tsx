@@ -8,6 +8,7 @@ import {
   Clapperboard,
   Film,
   FolderKanban,
+  Globe,
   Layers,
   LayoutDashboard,
   ListVideo,
@@ -34,6 +35,7 @@ const groups = [
     label: "مدیریت محتوا",
     items: [
       { href: "/admin/titles", label: "عنوان‌ها", icon: Film },
+      { href: "/admin/tmdb", label: "کشف TMDB", icon: Globe },
       { href: "/admin/series", label: "سریال‌ها", icon: ListVideo },
       { href: "/admin/categories", label: "دسته‌بندی‌ها", icon: FolderKanban },
       { href: "/admin/genres", label: "ژانرها", icon: Tags },

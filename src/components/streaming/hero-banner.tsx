@@ -88,7 +88,7 @@ export function HeroBanner({ featured }: { featured: Title[] }) {
               <Button asChild size="lg" className="min-w-32">
                 <Link href={`/watch/${item.id}`}><Play className="fill-current" /> تماشا</Link>
               </Button>
-              <TrailerModal title={item.title} />
+              <TrailerModal title={item.title} src={item.trailerUrl} />
               <Button asChild variant="glass" size="lg">
                 <Link href={`/title/${item.slug}`}><Info /> اطلاعات بیشتر</Link>
               </Button>

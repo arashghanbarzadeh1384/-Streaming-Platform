@@ -7,6 +7,7 @@ import { ChevronLeft, Home } from "lucide-react";
 const labels: Record<string, string> = {
   admin: "داشبورد",
   titles: "عنوان‌ها",
+  tmdb: "کشف TMDB",
   series: "سریال‌ها",
   categories: "دسته‌بندی‌ها",
   genres: "ژانرها",
