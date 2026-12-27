@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "infra": "docker compose up -d postgres redis minio minio-init mailpit",
+    "backend": "npm --prefix backend run dev"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.29",

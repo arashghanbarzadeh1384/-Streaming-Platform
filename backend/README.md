@@ -78,10 +78,17 @@ npx prisma generate
 npx prisma migrate dev --name init
 npx tsx prisma/seed.ts --reset
 
-# 4. Run API and worker
-npm run start:dev          # http://localhost:4000/api/v1
-npm run start:worker       # BullMQ consumer (separate terminal)
+# 4. Run API + worker (one command, watch mode)
+npm run dev                # builds once, then runs API + worker with live reload
+
+# or run them separately
+npm run start:dev          # API → http://localhost:4000/api/v1
+npm run start:worker       # BullMQ consumer (builds, then runs dist/worker.js)
 ```
+
+> Do not run the worker with `tsx src/worker.ts`: esbuild/tsx does not emit
+> decorator metadata, so NestJS dependency injection fails. Use `npm run dev`,
+> `npm run start:worker`, or the compiled `npm run start:worker:prod`.
 
 Health: `GET http://localhost:4000/api/v1/health`
 Swagger: `http://localhost:4000/api/v1/docs`

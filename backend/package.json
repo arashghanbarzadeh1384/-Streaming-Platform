@@ -8,6 +8,7 @@
   "type": "module",
   "scripts": {
     "build": "prisma generate && nest build",
+    "dev": "node scripts/dev.mjs",
     "deploy": "nest deploy",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
     "prisma:generate": "prisma generate",
@@ -18,7 +19,8 @@
     "start:dev": "nest start --watch",
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/main.js",
-    "start:worker": "tsx src/worker.ts",
+    "start:worker": "npm run build && node dist/worker.js",
+    "dev:worker": "npm run build && node --watch dist/worker.js",
     "start:worker:prod": "node dist/worker.js",
     "lint": "oxlint --type-aware src/ test/",
     "test": "vitest run",

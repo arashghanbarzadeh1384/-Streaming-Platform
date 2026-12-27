@@ -146,14 +146,18 @@ npm install
 npx prisma generate
 npx prisma migrate deploy     # or: npx prisma migrate dev
 npx tsx prisma/seed.ts --reset
-npm run start:dev             # API → http://localhost:4000/api/v1
+npm run dev                   # builds, then runs API + worker in watch mode
 ```
 
-Optional worker (separate terminal):
+`npm run dev` builds once (`prisma generate` + `nest build`) and then runs the API
+(`http://localhost:4000/api/v1`) and the BullMQ worker together with live reload.
+Press `Ctrl+C` to stop both.
+
+Prefer separate terminals? Run each process on its own:
 
 ```bash
-cd backend
-npm run start:worker
+npm run start:dev             # API only (watch)
+npm run start:worker          # worker only (builds, then runs dist/worker.js)
 ```
 
 - Health: `http://localhost:4000/api/v1/health`
@@ -168,6 +172,9 @@ cp .env.example .env.local    # API_URL + NEXT_PUBLIC_API_MODE
 npm install --legacy-peer-deps
 npm run dev                   # http://localhost:3000
 ```
+
+Handy root scripts: `npm run infra` starts the Docker services, and
+`npm run backend` runs the backend dev runner from the repository root.
 
 Open `http://localhost:3000`. The storefront reads catalog data from the API through
 the same-origin BFF proxy and falls back to the bundled demo catalog if the API is
@@ -231,14 +238,22 @@ npm test           # Vitest + React Testing Library
 ### Backend (`backend/`)
 
 ```bash
-npm run start:dev        # API with watch mode
-npm run start:worker     # BullMQ worker
+npm run dev              # build + API + worker (watch mode) — recommended
+npm run start:dev        # API only (watch)
+npm run start:worker     # worker only (builds, then runs dist/worker.js)
 npm run build            # prisma generate + nest build
 npm run lint             # oxlint (type-aware)
 npm test                 # Vitest unit tests
 RUN_E2E=true npm run test:e2e   # e2e (needs Docker stack + migrated DB)
 npx prisma migrate deploy
 npx tsx prisma/seed.ts --reset
+```
+
+### Root convenience scripts
+
+```bash
+npm run infra    # start Postgres, Redis, MinIO + init, Mailpit via Docker Compose
+npm run backend  # run the backend dev runner (API + worker) from the repo root
 ```
 
 ---
