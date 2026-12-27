@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#101a0c"/><stop offset=".48" stop-color="#315b2a"/><stop offset="1" stop-color="#86b84f"/></linearGradient>
+    <radialGradient id="glow" cx="72%" cy="40%" r="48%"><stop stop-color="#f1ffd6" stop-opacity=".82"/><stop offset=".38" stop-color="#86b84f" stop-opacity=".42"/><stop offset="1" stop-color="#101a0c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#050506" stop-opacity=".96"/><stop offset=".48" stop-color="#050506" stop-opacity=".35"/><stop offset="1" stop-color="#050506" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bottom" x1="0" y1="0" x2="0" y2="1"><stop offset=".54" stop-color="#050506" stop-opacity="0"/><stop offset="1" stop-color="#050506" stop-opacity=".96"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .1"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <circle cx="993" cy="390" r="390" fill="url(#glow)"/>
+  <g opacity=".28" fill="none" stroke="#f1ffd6" stroke-width="2">
+    <circle cx="993" cy="390" r="170"/><circle cx="993" cy="390" r="270"/><circle cx="993" cy="390" r="370"/>
+  </g>
+  <path d="M0 820 L260 640 L480 760 L730 470 L980 740 L1230 520 L1500 720 L1740 510 L1920 680 L1920 1080 L0 1080Z" fill="#101a0c" opacity=".9"/>
+  <path d="M0 920 L330 710 L620 860 L910 630 L1200 870 L1480 680 L1920 880 L1920 1080 L0 1080Z" fill="#050506" opacity=".72"/>
+  <rect width="1920" height="1080" filter="url(#grain)" opacity=".45"/>
+  <rect width="1920" height="1080" fill="url(#left)"/>
+  <rect width="1920" height="1080" fill="url(#bottom)"/>
+  <text x="110" y="118" font-family="Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="8" fill="#f1ffd6" opacity=".72">PARDEH ORIGINAL · ORBIT 9</text>
+</svg>
