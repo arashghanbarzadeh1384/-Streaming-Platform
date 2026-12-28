@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import Image from "next/image";
+import { useEffect, useMemo, useState } from "react";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   Check,
   Clock3,
@@ -24,6 +25,7 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { EmptyState } from "@/components/ui/empty-state";
 import { Textarea } from "@/components/ui/input";
+import { Skeleton } from "@/components/ui/skeleton";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { ContentCarousel } from "@/components/streaming/content-carousel";
 import { EpisodeCard } from "@/components/streaming/episode-card";
@@ -31,12 +33,18 @@ import { GenreBadge } from "@/components/streaming/genre-badge";
 import { Rating } from "@/components/streaming/rating";
 import { SeasonSelector } from "@/components/streaming/season-selector";
 import { TrailerModal } from "@/components/streaming/trailer-modal";
+import { buildWatchPath, ensureLocalTitle } from "@/features/catalog/tmdb-actions";
+import { mapTmdbDetails, mapTmdbSeasonDetails, parseTmdbSlug, resolveTitleGenres } from "@/features/catalog/tmdb-mapper";
 import { useAppStore } from "@/stores/app-store";
+import { ApiError } from "@/lib/api/types";
 import { CONTENT_TYPE_LABELS } from "@/lib/constants";
 import { formatCompact, formatDate, formatDuration, formatNumber, formatRelative } from "@/lib/formatters";
 import { cn } from "@/lib/utils";
+import { apiTmdbService } from "@/services/api/tmdb-service";
+import type { Season, Title } from "@/types";
 
 export function TitleDetail({ slug }: { slug: string }) {
+  const router = useRouter();
   const allTitles = useAppStore((state) => state.titles);
   const genres = useAppStore((state) => state.genres);
   const users = useAppStore((state) => state.users);
@@ -48,59 +56,198 @@ export function TitleDetail({ slug }: { slug: string }) {
   const toggleWatchlist = useAppStore((state) => state.toggleWatchlist);
   const setLike = useAppStore((state) => state.setLike);
   const addReview = useAppStore((state) => state.addReview);
-  const item = allTitles.find((entry) => entry.slug === slug);
-  const [seasonId, setSeasonId] = useState(item?.seasons?.[0]?.id ?? "");
+
+  const parsed = parseTmdbSlug(slug);
+  const isRemote = parsed !== null;
+  const tmdbMediaType = parsed?.mediaType;
+  const tmdbId = parsed?.tmdbId;
+  const localItem = allTitles.find((entry) => entry.slug === slug);
+
+  const [remoteData, setRemoteData] = useState<{ slug: string; item: Title } | null>(null);
+  const [remoteError, setRemoteError] = useState<{ slug: string; message: string } | null>(null);
+  const [seasonCache, setSeasonCache] = useState<Record<string, Season>>({});
+  const [seasonId, setSeasonId] = useState(localItem?.seasons?.[0]?.id ?? "");
   const [reviewOpen, setReviewOpen] = useState(false);
   const [reviewText, setReviewText] = useState("");
   const [reviewRating, setReviewRating] = useState(5);
+  const [actionPending, setActionPending] = useState<"play" | "list" | "like" | null>(null);
+
+  useEffect(() => {
+    if (tmdbMediaType === undefined || tmdbId === undefined) return;
+    let cancelled = false;
+    void (async () => {
+      try {
+        const details =
+          tmdbMediaType === "movie"
+            ? await apiTmdbService.movieDetails(tmdbId)
+            : await apiTmdbService.tvDetails(tmdbId);
+        if (cancelled) return;
+        setRemoteData({ slug, item: mapTmdbDetails(details) });
+      } catch (caught) {
+        if (cancelled) return;
+        setRemoteError({
+          slug,
+          message: caught instanceof ApiError ? caught.message : "دریافت جزئیات این عنوان از TMDB ناموفق بود.",
+        });
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [slug, tmdbMediaType, tmdbId]);
+
+  const item = isRemote ? (remoteData?.slug === slug ? remoteData.item : null) : localItem;
+  const activeRemoteError = remoteError?.slug === slug ? remoteError.message : null;
+  const remoteLoading = isRemote && !item && !activeRemoteError;
+
+  const baseSeason = item?.seasons?.find((season) => season.id === seasonId) ?? item?.seasons?.[0];
+  const baseSeasonNumber = baseSeason?.number;
+  const seasonKey =
+    tmdbId !== undefined && baseSeasonNumber !== undefined ? `${tmdbId}-${baseSeasonNumber}` : "";
+  const activeSeason = useMemo(() => {
+    if (!baseSeason) return undefined;
+    return (seasonKey ? seasonCache[seasonKey] : undefined) ?? baseSeason;
+  }, [baseSeason, seasonCache, seasonKey]);
+
+  const backdrop = item?.backdrop ?? "";
+  useEffect(() => {
+    if (tmdbMediaType !== "series" || tmdbId === undefined || baseSeasonNumber === undefined) return;
+    const key = `${tmdbId}-${baseSeasonNumber}`;
+    if (seasonCache[key]) return;
+    let cancelled = false;
+    void (async () => {
+      try {
+        const details = await apiTmdbService.seasonDetails(tmdbId, baseSeasonNumber);
+        if (cancelled) return;
+        setSeasonCache((previous) => ({
+          ...previous,
+          [key]: mapTmdbSeasonDetails(details, tmdbId, backdrop),
+        }));
+      } catch {
+        // The season stays empty; the UI shows a clear empty episode list.
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [tmdbMediaType, tmdbId, baseSeasonNumber, seasonCache, backdrop]);
+
+  if (isRemote && remoteLoading && !item) {
+    return (
+      <div className="container-page space-y-6 pt-32 pb-12">
+        <Skeleton className="h-[52svh] w-full rounded-3xl" />
+        <div className="space-y-3">
+          <Skeleton className="h-8 w-64" />
+          <Skeleton className="h-4 w-full max-w-2xl" />
+          <Skeleton className="h-4 w-full max-w-xl" />
+        </div>
+      </div>
+    );
+  }
 
   if (!item) {
     return (
       <div className="container-page pt-32 pb-12">
-        <EmptyState icon={Film} title="این عنوان پیدا نشد" description="ممکن است حذف شده باشد یا نشانی آن تغییر کرده باشد." action={<Button asChild><Link href="/browse">بازگشت به کاوش</Link></Button>} />
+        <EmptyState
+          icon={Film}
+          title="این عنوان پیدا نشد"
+          description={
+            activeRemoteError
+              ? activeRemoteError
+              : "ممکن است حذف شده باشد یا نشانی آن تغییر کرده باشد."
+          }
+          action={<Button asChild><Link href="/browse">بازگشت به کاوش</Link></Button>}
+        />
       </div>
     );
   }
 
   const currentTitle = item;
-  const saved = watchlist.includes(item.id);
-  const itemGenres = genres.filter((genre) => item.genres.includes(genre.id));
-  const activeSeason = item.seasons?.find((season) => season.id === seasonId) ?? item.seasons?.[0];
-  const approvedReviews = reviews.filter((review) => review.titleId === item.id && review.status === "approved");
+  const localMatch = allTitles.find((entry) => entry.slug === item.slug);
+  const resolvedId = localMatch?.id ?? item.id;
+  const saved = watchlist.includes(resolvedId);
+  const itemGenres = resolveTitleGenres(item, genres);
+  const approvedReviews = reviews.filter((review) => review.titleId === resolvedId && review.status === "approved");
   const related = allTitles
-    .filter((entry) => entry.id !== item.id && entry.status === "published")
+    .filter((entry) => entry.id !== resolvedId && entry.status === "published")
     .map((entry) => ({ entry, score: entry.genres.filter((genre) => item.genres.includes(genre)).length * 3 + (entry.type === item.type ? 2 : 0) }))
     .sort((a, b) => b.score - a.score || b.entry.rating - a.entry.rating)
     .slice(0, 10)
     .map(({ entry }) => entry);
   const recommended = allTitles
-    .filter((entry) => entry.id !== item.id && entry.status === "published" && entry.rating >= 8.3)
+    .filter((entry) => entry.id !== resolvedId && entry.status === "published" && entry.rating >= 8.3)
     .sort((a, b) => b.rating - a.rating)
     .slice(0, 10);
-  const likeCount = Math.round(item.views / 100_000) + (likes[item.id] === "like" ? 1 : 0);
+  const likeCount = Math.round(item.views / 100_000) + (likes[resolvedId] === "like" ? 1 : 0);
+  const hasDirectTrailer = /\.(mp4|webm|m3u8)(\?|$)/i.test(item.trailerUrl);
+  const episodeCount = item.seasons?.reduce((sum, season) => sum + season.episodes.length, 0) ?? 0;
 
-  function toggleList() {
-    toggleWatchlist(currentTitle.id);
-    toast.success(saved ? `«${currentTitle.title}» از لیست شما حذف شد.` : `«${currentTitle.title}» به لیست شما اضافه شد.`);
+  async function toggleList() {
+    if (actionPending) return;
+    setActionPending("list");
+    try {
+      const local = await ensureLocalTitle(currentTitle);
+      const wasSaved = useAppStore.getState().watchlist.includes(local.id);
+      toggleWatchlist(local.id);
+      toast.success(wasSaved ? `«${currentTitle.title}» از لیست شما حذف شد.` : `«${currentTitle.title}» به لیست شما اضافه شد.`);
+    } catch (caught) {
+      toast.error(
+        caught instanceof ApiError ? caught.message : "امکان به‌روزرسانی لیست شما نیست. اتصال سرور را بررسی کنید.",
+      );
+    } finally {
+      setActionPending(null);
+    }
   }
 
-  function react(value: "like" | "dislike") {
-    const active = likes[currentTitle.id] === value;
-    setLike(currentTitle.id, value);
-    toast.success(active ? "واکنش شما برداشته شد." : value === "like" ? "به این عنوان علاقه‌مند شدید." : "واکنش شما ثبت شد.");
+  async function play(selection?: { seasonNumber?: number; episodeNumber?: number }) {
+    if (actionPending) return;
+    setActionPending("play");
+    try {
+      const local = await ensureLocalTitle(currentTitle);
+      router.push(buildWatchPath(local, selection));
+    } catch (caught) {
+      toast.error(
+        caught instanceof ApiError ? caught.message : "امکان شروع پخش نیست. اتصال سرور را بررسی کنید.",
+      );
+      setActionPending(null);
+    }
   }
 
-  function submitReview(event: React.FormEvent) {
+  async function react(value: "like" | "dislike") {
+    if (actionPending) return;
+    setActionPending("like");
+    try {
+      const local = await ensureLocalTitle(currentTitle);
+      const active = useAppStore.getState().likes[local.id] === value;
+      setLike(local.id, value);
+      toast.success(active ? "واکنش شما برداشته شد." : value === "like" ? "به این عنوان علاقه‌مند شدید." : "واکنش شما ثبت شد.");
+    } catch (caught) {
+      toast.error(
+        caught instanceof ApiError ? caught.message : "امکان ثبت واکنش شما نیست. اتصال سرور را بررسی کنید.",
+      );
+    } finally {
+      setActionPending(null);
+    }
+  }
+
+  async function submitReview(event: React.FormEvent) {
     event.preventDefault();
     if (reviewText.trim().length < 10) {
       toast.error("نظر باید حداقل ۱۰ کاراکتر باشد.");
       return;
     }
-    addReview({ titleId: currentTitle.id, userId: "u-01", rating: reviewRating, text: reviewText.trim() });
-    setReviewText("");
-    setReviewRating(5);
-    setReviewOpen(false);
-    toast.success("نظر شما ثبت شد و پس از تأیید نمایش داده می‌شود.");
+    try {
+      const local = await ensureLocalTitle(currentTitle);
+      addReview({ titleId: local.id, userId: "u-01", rating: reviewRating, text: reviewText.trim() });
+      setReviewText("");
+      setReviewRating(5);
+      setReviewOpen(false);
+      toast.success("نظر شما ثبت شد و پس از تأیید نمایش داده می‌شود.");
+    } catch (caught) {
+      toast.error(
+        caught instanceof ApiError ? caught.message : "امکان ثبت نظر شما نیست. اتصال سرور را بررسی کنید.",
+      );
+    }
   }
 
   return (
@@ -118,29 +265,40 @@ export function TitleDetail({ slug }: { slug: string }) {
               <div className="mb-4 flex flex-wrap items-center gap-2">
                 {item.exclusive && <Badge className="border-primary/40 bg-primary/15 text-primary">✦ پرده اورجینال</Badge>}
                 <Badge variant="dark">{CONTENT_TYPE_LABELS[item.type]}</Badge>
-                <Badge variant="dark">{item.quality}</Badge>
-                <Badge variant="dark">{item.ageRating}</Badge>
+                {item.quality ? <Badge variant="dark">{item.quality}</Badge> : null}
+                {item.ageRating ? <Badge variant="dark">{item.ageRating}</Badge> : null}
+                {isRemote && <Badge variant="dark">داده زنده TMDB</Badge>}
               </div>
               <p className="text-xs font-semibold tracking-[0.18em] text-primary">{item.originalTitle.toUpperCase()}</p>
               <h1 className="mt-2 text-4xl font-black leading-tight tracking-tight sm:text-6xl">{item.title}</h1>
               <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-white/75">
-                <Rating value={item.rating} className="text-white" showSource />
+                <Rating value={item.rating} className="text-white" showSource sourceLabel={isRemote ? "TMDB" : undefined} />
                 <span>{formatNumber(item.releaseYear)}</span>
-                <span>{item.type === "series" ? `${formatNumber(item.seasons?.length ?? 1)} فصل · ${formatNumber(item.seasons?.reduce((sum, season) => sum + season.episodes.length, 0) ?? 0)} قسمت` : formatDuration(item.runtime)}</span>
-                <span>{formatCompact(item.views)} بازدید نمایشی</span>
+                <span>
+                  {item.type === "series"
+                    ? item.seasons?.length
+                      ? `${formatNumber(item.seasons.length)} فصل · ${formatNumber(episodeCount)} قسمت`
+                      : "سریال"
+                    : item.runtime > 0
+                      ? formatDuration(item.runtime)
+                      : "فیلم"}
+                </span>
+                {item.views > 0 && <span>{formatCompact(item.views)} بازدید نمایشی</span>}
               </div>
               <p className="mt-5 max-w-2xl text-pretty text-sm leading-8 text-white/75 sm:text-base">{item.description}</p>
               <div className="mt-5 flex flex-wrap gap-2">
                 {itemGenres.map((genre) => <GenreBadge key={genre.id} id={genre.id} name={genre.name} variant="dark" />)}
               </div>
               <div className="mt-7 flex flex-wrap items-center gap-2.5">
-                <Button asChild size="lg"><Link href={`/watch/${item.id}`}><Play className="fill-current" /> {item.type === "series" ? "پخش قسمت اول" : "تماشای فیلم"}</Link></Button>
-                <TrailerModal title={item.title} src={item.trailerUrl} />
-                <Button variant="glass" size="lg" onClick={toggleList}>{saved ? <Check className="text-primary" /> : <Plus />} {saved ? "در لیست من" : "افزودن به لیست"}</Button>
+                <Button size="lg" onClick={() => play()} disabled={actionPending !== null}>
+                  <Play className="fill-current" /> {actionPending === "play" ? "در حال آماده‌سازی…" : item.type === "series" ? "پخش قسمت اول" : "تماشای فیلم"}
+                </Button>
+                {hasDirectTrailer && <TrailerModal title={item.title} src={item.trailerUrl} />}
+                <Button variant="glass" size="lg" onClick={toggleList} disabled={actionPending !== null}>{saved ? <Check className="text-primary" /> : <Plus />} {saved ? "در لیست من" : "افزودن به لیست"}</Button>
                 <div className="flex items-center rounded-lg border border-white/15 bg-black/35 backdrop-blur-md">
-                  <Button variant="ghost" size="icon" onClick={() => react("like")} className={cn("rounded-e-none text-white/75 hover:bg-white/10 hover:text-white", likes[item.id] === "like" && "text-primary")} aria-label="پسندیدن"><ThumbsUp /></Button>
+                  <Button variant="ghost" size="icon" onClick={() => react("like")} disabled={actionPending !== null} className={cn("rounded-e-none text-white/75 hover:bg-white/10 hover:text-white", likes[resolvedId] === "like" && "text-primary")} aria-label="پسندیدن"><ThumbsUp /></Button>
                   <span className="px-1 text-[11px] text-white/55">{formatNumber(likeCount)}</span>
-                  <Button variant="ghost" size="icon" onClick={() => react("dislike")} className={cn("rounded-s-none text-white/75 hover:bg-white/10 hover:text-white", likes[item.id] === "dislike" && "text-secondary")} aria-label="نپسندیدن"><ThumbsDown /></Button>
+                  <Button variant="ghost" size="icon" onClick={() => react("dislike")} disabled={actionPending !== null} className={cn("rounded-s-none text-white/75 hover:bg-white/10 hover:text-white", likes[resolvedId] === "dislike" && "text-secondary")} aria-label="نپسندیدن"><ThumbsDown /></Button>
                 </div>
               </div>
             </div>
@@ -155,28 +313,46 @@ export function TitleDetail({ slug }: { slug: string }) {
               <section>
                 <SectionHeading title="قسمت‌ها" subtitle={`${formatNumber(activeSeason.episodes.length)} قسمت در فصل ${formatNumber(activeSeason.number)}`} />
                 <SeasonSelector seasons={item.seasons ?? []} value={activeSeason.id} onChange={setSeasonId} />
-                <div className="mt-5 grid gap-3">
-                  {activeSeason.episodes.map((episode) => {
-                    const episodeProgress = progress.find((entry) => entry.episodeId === episode.id);
-                    return <EpisodeCard key={episode.id} title={item} episode={episode} progress={episodeProgress ? Math.round((episodeProgress.progressSeconds / Math.max(1, episodeProgress.durationSeconds)) * 100) : undefined} />;
-                  })}
-                </div>
+                {activeSeason.episodes.length === 0 ? (
+                  <p className="mt-5 rounded-xl border border-dashed border-border p-5 text-sm text-muted">
+                    اطلاعات قسمت‌های این فصل در حال بارگذاری است یا در TMDB ثبت نشده است.
+                  </p>
+                ) : (
+                  <div className="mt-5 grid gap-3">
+                    {activeSeason.episodes.map((episode) => {
+                      const episodeProgress = progress.find((entry) => entry.episodeId === episode.id);
+                      return (
+                        <EpisodeCard
+                          key={episode.id}
+                          title={item}
+                          episode={episode}
+                          progress={episodeProgress ? Math.round((episodeProgress.progressSeconds / Math.max(1, episodeProgress.durationSeconds)) * 100) : undefined}
+                          onPlay={isRemote ? () => play({ seasonNumber: activeSeason.number, episodeNumber: episode.number }) : undefined}
+                        />
+                      );
+                    })}
+                  </div>
+                )}
               </section>
             )}
 
             <section>
-              <SectionHeading title="درباره این اثر" subtitle="جزئیات تولید و اطلاعات نمایشی" />
+              <SectionHeading title="درباره این اثر" subtitle={isRemote ? "جزئیات تولید از TMDB" : "جزئیات تولید و اطلاعات نمایشی"} />
               <div className="grid gap-x-8 gap-y-5 rounded-2xl border border-border bg-surface/50 p-5 sm:grid-cols-2 sm:p-6">
-                <InfoRow icon={Film} label="کارگردان" value={item.director} />
-                <InfoRow icon={Users} label="سازندگان" value={item.creators.join("، ")} />
-                <InfoRow icon={Users} label="بازیگران" value={item.cast.join("، ")} />
-                <InfoRow icon={Globe2} label="کشور / شرکت تولید" value={`${item.country} · ${item.productionCompany}`} />
+                <InfoRow icon={Film} label="کارگردان" value={item.director || "—"} />
+                <InfoRow icon={Users} label="سازندگان" value={item.creators.join("، ") || "—"} />
+                <InfoRow icon={Users} label="بازیگران" value={item.cast.join("، ") || "—"} />
+                <InfoRow icon={Globe2} label="کشور / شرکت تولید" value={[item.country, item.productionCompany].filter(Boolean).join(" · ") || "—"} />
                 <InfoRow icon={Clock3} label="تاریخ انتشار" value={formatDate(item.releaseDate, "d MMMM yyyy")} />
-                <InfoRow icon={Languages} label="زبان‌ها" value={item.languages.join("، ")} />
-                <InfoRow icon={Languages} label="زیرنویس‌ها" value={item.subtitles.join("، ")} />
-                <InfoRow icon={Film} label="کیفیت / رده سنی" value={`${item.quality} · ${item.ageRating}`} />
+                <InfoRow icon={Languages} label="زبان‌ها" value={item.languages.join("، ") || "—"} />
+                <InfoRow icon={Languages} label="زیرنویس‌ها" value={item.subtitles.join("، ") || "—"} />
+                <InfoRow icon={Film} label="کیفیت / رده سنی" value={[item.quality, item.ageRating].filter(Boolean).join(" · ") || "—"} />
               </div>
-              <p className="mt-4 text-xs leading-6 text-muted-2">اطلاعات این صفحه، از جمله امتیاز و آمار بازدید، داده نمایشی نمونه است و از سرویس واقعی محتوا دریافت نشده است.</p>
+              <p className="mt-4 text-xs leading-6 text-muted-2">
+                {isRemote
+                  ? "اطلاعات این صفحه به‌صورت زنده از TMDB دریافت شده است؛ امتیاز و تصاویر متعلق به TMDB هستند."
+                  : "اطلاعات این صفحه، از جمله امتیاز و آمار بازدید، داده نمایشی نمونه است و از سرویس واقعی محتوا دریافت نشده است."}
+              </p>
             </section>
 
             <section>
@@ -254,16 +430,16 @@ export function TitleDetail({ slug }: { slug: string }) {
               <dl className="mt-4 space-y-3 text-sm">
                 <QuickRow label="نوع" value={CONTENT_TYPE_LABELS[item.type]} />
                 <QuickRow label="سال انتشار" value={formatNumber(item.releaseYear)} />
-                <QuickRow label="مدت" value={item.type === "series" ? `${formatNumber(item.seasons?.reduce((sum, season) => sum + season.episodes.length, 0) ?? 0)} قسمت` : formatDuration(item.runtime)} />
-                <QuickRow label="رده سنی" value={item.ageRating} />
-                <QuickRow label="کیفیت" value={item.quality} />
-                <QuickRow label="امتیاز نمایشی" value={`${formatNumber(item.rating)} از ۱۰`} />
+                <QuickRow label="مدت" value={item.type === "series" ? `${formatNumber(episodeCount)} قسمت` : item.runtime > 0 ? formatDuration(item.runtime) : "—"} />
+                <QuickRow label="رده سنی" value={item.ageRating || "—"} />
+                <QuickRow label="کیفیت" value={item.quality || "—"} />
+                <QuickRow label={isRemote ? "امتیاز TMDB" : "امتیاز نمایشی"} value={`${formatNumber(item.rating)} از ۱۰`} />
               </dl>
             </div>
             <div className="rounded-2xl border border-primary/20 bg-primary/8 p-5">
               <h2 className="flex items-center gap-2 text-base font-bold"><Heart className="size-4 text-primary" /> این اثر را دوست دارید؟</h2>
               <p className="mt-2 text-sm leading-6 text-muted">با افزودن به لیست، تماشای آن را برای بعد ذخیره کنید و پیشنهادهای دقیق‌تری بگیرید.</p>
-              <Button variant={saved ? "secondary" : "default"} className="mt-4 w-full" onClick={toggleList}>{saved ? <Check /> : <Plus />} {saved ? "در لیست من" : "افزودن به لیست من"}</Button>
+              <Button variant={saved ? "secondary" : "default"} className="mt-4 w-full" onClick={toggleList} disabled={actionPending !== null}>{saved ? <Check /> : <Plus />} {saved ? "در لیست من" : "افزودن به لیست من"}</Button>
             </div>
           </aside>
         </div>

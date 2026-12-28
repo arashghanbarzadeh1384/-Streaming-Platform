@@ -297,3 +297,13 @@ export interface TmdbEpisodeDetails extends TmdbEpisodeSummary {
   crew: string[];
   guestStars: string[];
 }
+
+export interface TmdbHomeSections {
+  trending: TmdbPage<TmdbTitlePreview>;
+  popularMovies: TmdbPage<TmdbTitlePreview>;
+  popularTv: TmdbPage<TmdbTitlePreview>;
+  topRatedMovies: TmdbPage<TmdbTitlePreview>;
+  topRatedTv: TmdbPage<TmdbTitlePreview>;
+  upcomingMovies: TmdbPage<TmdbTitlePreview>;
+  genres: { movie: TmdbGenre[]; tv: TmdbGenre[] };
+}

@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import Link from "next/link";
 import { Play, Trash2 } from "lucide-react";
 import { toast } from "sonner";

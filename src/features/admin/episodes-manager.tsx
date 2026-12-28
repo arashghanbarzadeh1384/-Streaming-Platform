@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import Link from "next/link";
 import { ArrowDown, ArrowRight, ArrowUp, Clapperboard, Edit3, ExternalLink, ListVideo, Plus, Save, Trash2 } from "lucide-react";
 import { toast } from "sonner";

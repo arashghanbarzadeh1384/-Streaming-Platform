@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Image from "next/image";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import Link from "next/link";
 import {
   Area,

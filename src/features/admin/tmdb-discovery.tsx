@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Image from "next/image";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import { useRouter } from "next/navigation";
 import { Download, Globe, RefreshCw, Search, Star } from "lucide-react";
 import { toast } from "sonner";

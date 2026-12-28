@@ -46,6 +46,7 @@ export const envSchema = z.object({
   TMDB_CACHE_TTL_SECONDS: z.coerce.number().int().min(0).max(86_400).default(300),
   TMDB_TIMEOUT_MS: z.coerce.number().int().min(500).max(60_000).default(8000),
   TMDB_MAX_RETRIES: z.coerce.number().int().min(0).max(5).default(2),
+  TMDB_PROXY_URL: z.string().optional(),
 });
 
 export type AppEnv = z.infer<typeof envSchema>;

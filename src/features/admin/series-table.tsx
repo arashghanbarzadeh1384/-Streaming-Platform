@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Image from "next/image";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import Link from "next/link";
 import type { ColumnDef } from "@tanstack/react-table";
 import { Archive, Clapperboard, ExternalLink, MoreHorizontal, Pencil, Plus, Send, Trash2 } from "lucide-react";

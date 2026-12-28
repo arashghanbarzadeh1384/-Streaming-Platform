@@ -5,6 +5,7 @@ import {
   ServiceUnavailableException,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
+import { ProxyAgent } from 'undici';
 
 interface CacheEntry {
   value: unknown;
@@ -17,6 +18,7 @@ export interface TmdbRequestOptions {
 }
 
 type TmdbQueryParams = Record<string, string | number | boolean | undefined>;
+type FetchInitWithDispatcher = RequestInit & { dispatcher?: ProxyAgent };
 
 const MAX_CACHE_ENTRIES = 200;
 const MIN_REQUEST_INTERVAL_MS = 50;
@@ -34,6 +36,7 @@ export class TmdbClient {
   private readonly cacheTtlMs: number;
   private readonly timeoutMs: number;
   private readonly maxRetries: number;
+  private readonly proxyAgent: ProxyAgent | null;
   private lastRequestAt = 0;
 
   constructor(config: ConfigService) {
@@ -47,6 +50,13 @@ export class TmdbClient {
     this.cacheTtlMs = Math.max(0, Number(config.get<number>('TMDB_CACHE_TTL_SECONDS') ?? 300)) * 1000;
     this.timeoutMs = Math.max(500, Number(config.get<number>('TMDB_TIMEOUT_MS') ?? 8000));
     this.maxRetries = Math.max(0, Number(config.get<number>('TMDB_MAX_RETRIES') ?? 2));
+    const proxyUrl =
+      config.get<string>('TMDB_PROXY_URL')?.trim() ||
+      config.get<string>('HTTPS_PROXY')?.trim() ||
+      config.get<string>('HTTP_PROXY')?.trim() ||
+      config.get<string>('ALL_PROXY')?.trim() ||
+      '';
+    this.proxyAgent = proxyUrl ? new ProxyAgent(proxyUrl) : null;
   }
 
   get imageBase(): string {
@@ -134,7 +144,9 @@ export class TmdbClient {
       try {
         const headers: Record<string, string> = { accept: 'application/json' };
         if (this.token) headers.authorization = `Bearer ${this.token}`;
-        const response = await fetch(url, { headers, signal: controller.signal });
+        const init: FetchInitWithDispatcher = { headers, signal: controller.signal };
+        if (this.proxyAgent) init.dispatcher = this.proxyAgent;
+        const response = await fetch(url, init);
 
         if (response.ok) return (await response.json()) as T;
 

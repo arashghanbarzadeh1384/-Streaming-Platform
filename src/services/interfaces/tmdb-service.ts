@@ -130,6 +130,32 @@ export interface TmdbImportResult {
   episodesImported: number;
 }
 
+export interface TmdbHomeSections {
+  trending: TmdbPage<TmdbTitlePreview>;
+  popularMovies: TmdbPage<TmdbTitlePreview>;
+  popularTv: TmdbPage<TmdbTitlePreview>;
+  topRatedMovies: TmdbPage<TmdbTitlePreview>;
+  topRatedTv: TmdbPage<TmdbTitlePreview>;
+  upcomingMovies: TmdbPage<TmdbTitlePreview>;
+  genres: { movie: TmdbGenre[]; tv: TmdbGenre[] };
+}
+
+export interface TmdbDiscoverInput {
+  type?: TmdbMediaType;
+  genre?: number;
+  year?: number;
+  minRating?: number;
+  sort?: "popular" | "rating" | "newest" | "title";
+  page?: number;
+}
+
+export interface TmdbStorefrontImportInput {
+  mediaType: TmdbMediaType;
+  tmdbId: number;
+  seasons?: number[];
+  includeSpecials?: boolean;
+}
+
 export interface TmdbService {
   popularMovies(page?: number): Promise<TmdbPage<TmdbTitlePreview>>;
   popularTv(page?: number): Promise<TmdbPage<TmdbTitlePreview>>;
@@ -138,6 +164,8 @@ export interface TmdbService {
     mediaType?: "all" | "movie" | "tv";
     page?: number;
   }): Promise<TmdbPage<TmdbTitlePreview>>;
+  home(): Promise<TmdbHomeSections>;
+  discover(input: TmdbDiscoverInput): Promise<TmdbPage<TmdbTitlePreview>>;
   genres(mediaType: "movie" | "tv" | "series"): Promise<TmdbGenre[]>;
   search(input: {
     q: string;
@@ -149,4 +177,5 @@ export interface TmdbService {
   seasonDetails(tvId: number, seasonNumber: number): Promise<TmdbSeasonDetails>;
   episodeDetails(tvId: number, seasonNumber: number, episodeNumber: number): Promise<TmdbEpisodeDetails>;
   importTitle(input: TmdbImportInput): Promise<TmdbImportResult>;
+  importToLibrary(input: TmdbStorefrontImportInput): Promise<TmdbImportResult>;
 }

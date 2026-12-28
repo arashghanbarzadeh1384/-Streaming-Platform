@@ -167,6 +167,8 @@ Simulated (frontend-only / no credentials required):
 
 | Endpoint | Description |
 | --- | --- |
+| `GET /tmdb/home` | Storefront home bundle: trending, popular/top-rated movies & TV, upcoming, genres |
+| `GET /tmdb/discover?type=&genre=&year=&minRating=&sort=&page=` | Filtered discover for movies/series |
 | `GET /tmdb/movies/popular?page=` | Popular movies (`fa-IR`, region `IR`) |
 | `GET /tmdb/tv/popular?page=` | Popular TV series |
 | `GET /tmdb/trending?window=day\|week&mediaType=all\|movie\|tv&page=` | Trending movies/TV |
@@ -176,6 +178,7 @@ Simulated (frontend-only / no credentials required):
 | `GET /tmdb/tv/:id` | TV details (cast, creators, seasons, certification, trailer) |
 | `GET /tmdb/tv/:id/seasons/:seasonNumber` | Season details + episodes |
 | `GET /tmdb/tv/:id/seasons/:seasonNumber/episodes/:episodeNumber` | Episode details |
+| `POST /tmdb/import` | Public storefront on-demand import (always publishes; throttled 20/min) |
 | `POST /admin/tmdb/import` | Import a movie/series into the local catalog (admin, `titles.create`) |
 
 Import body: `{ "mediaType": "movie" | "series", "tmdbId": 550, "publish": false,
@@ -185,6 +188,10 @@ upserts `Title`, `Movie`/`Series`, `Season`, `Episode`, `TitleTranslation`,
 `Genre` links and `TitleCredit` rows. Existing episode `sourceUrl` values are
 never overwritten. Imported titles default to `DRAFT`; video playback requires
 uploading a real media asset afterwards.
+
+The storefront uses `POST /tmdb/import` with `{ "mediaType", "tmdbId" }` (no
+`publish` field — it always publishes) when a visitor plays, bookmarks, likes or
+reviews a live TMDB title. The admin endpoint keeps its `DRAFT` default.
 
 Localization: requests use `TMDB_LANGUAGE` (`fa-IR`) first; when no Persian
 translation exists (or overview/title is empty), the service fetches

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useMemo, useState } from "react";
-import Image from "next/image";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import type { ColumnDef } from "@tanstack/react-table";
 import { CheckCircle2, Eye, EyeOff, MoreHorizontal, ShieldAlert, Star, Trash2, XCircle } from "lucide-react";
 import { toast } from "sonner";

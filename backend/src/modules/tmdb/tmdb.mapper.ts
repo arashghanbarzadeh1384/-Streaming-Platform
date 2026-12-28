@@ -38,6 +38,45 @@ const COUNTRY_NAMES: Record<string, string> = {
   HK: 'هنگ‌کنگ',
 };
 
+/**
+ * TMDB does not localize genre names for `fa-IR`, so the genre list endpoint
+ * returns `name: null`. We translate the stable genre ids ourselves and fall
+ * back to the English name supplied by TMDB.
+ */
+const GENRE_NAMES_FA: Record<number, string> = {
+  28: 'اکشن',
+  12: 'ماجراجویی',
+  16: 'انیمیشن',
+  35: 'کمدی',
+  80: 'جنایی',
+  99: 'مستند',
+  18: 'درام',
+  10751: 'خانوادگی',
+  14: 'فانتزی',
+  36: 'تاریخی',
+  27: 'ترسناک',
+  10402: 'موسیقی',
+  9648: 'معمایی',
+  10749: 'عاشقانه',
+  878: 'علمی‌تخیلی',
+  10770: 'فیلم تلویزیونی',
+  53: 'دلهره‌آور',
+  10752: 'جنگی',
+  37: 'وسترن',
+  10759: 'اکشن و ماجراجویی',
+  10762: 'کودکان',
+  10763: 'خبری',
+  10764: 'واقع‌نما',
+  10765: 'علمی‌تخیلی و فانتزی',
+  10766: 'سریال روزانه',
+  10767: 'گفت‌وگو',
+  10768: 'جنگ و سیاست',
+};
+
+export function mapGenreName(id: number, fallback?: string): string {
+  return GENRE_NAMES_FA[id] ?? fallback ?? `ژانر ${id}`;
+}
+
 export function tmdbImageUrl(imageBaseUrl: string, size: string, path?: string | null): string {
   if (!path) return '';
   const base = imageBaseUrl.replace(/\/+$/, '');
@@ -322,5 +361,5 @@ export function mapEpisodeDetails(
 }
 
 export function mapGenreList(genres: TmdbGenre[]): TmdbGenre[] {
-  return genres.map((genre) => ({ id: genre.id, name: genre.name }));
+  return genres.map((genre) => ({ id: genre.id, name: mapGenreName(genre.id, genre.name) }));
 }

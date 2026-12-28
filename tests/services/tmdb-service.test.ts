@@ -75,4 +75,49 @@ describe("apiTmdbService", () => {
     expect(error).toBeInstanceOf(ApiError);
     expect(error).toMatchObject({ status: 503, code: "TMDB_NOT_CONFIGURED" });
   });
+
+  it("loads the storefront home bundle from the TMDB proxy", async () => {
+    const fetcher = vi.fn().mockResolvedValue(envelope({ trending: { items: [], meta: {} } }));
+    vi.stubGlobal("fetch", fetcher);
+
+    await apiTmdbService.home();
+
+    const [url] = fetcher.mock.calls[0] as [string];
+    expect(url).toBe("/api/v1/tmdb/home");
+  });
+
+  it("builds discover queries with filters and sorting", async () => {
+    const fetcher = vi.fn().mockResolvedValue(
+      envelope({ items: [], meta: { page: 2, pageSize: 20, total: 0, totalPages: 1 } }),
+    );
+    vi.stubGlobal("fetch", fetcher);
+
+    await apiTmdbService.discover({
+      type: "series",
+      genre: 18,
+      year: 2024,
+      minRating: 8,
+      sort: "rating",
+      page: 2,
+    });
+
+    const [url] = fetcher.mock.calls[0] as [string];
+    expect(url).toBe("/api/v1/tmdb/discover?page=2&type=series&genre=18&year=2024&minRating=8&sort=rating");
+  });
+
+  it("imports storefront titles through the public TMDB import endpoint", async () => {
+    const fetcher = vi.fn().mockResolvedValue(
+      envelope({ created: true, titleId: "title-2", slug: "tmdb-tv-1396", seasonsImported: 5, episodesImported: 62 }),
+    );
+    vi.stubGlobal("fetch", fetcher);
+
+    const result = await apiTmdbService.importToLibrary({ mediaType: "series", tmdbId: 1396 });
+
+    expect(result.titleId).toBe("title-2");
+    const [url, init] = fetcher.mock.calls[0] as [string, RequestInit];
+    expect(url).toBe("/api/v1/tmdb/import");
+    expect(init.method).toBe("POST");
+    expect(init.body).toBe(JSON.stringify({ mediaType: "series", tmdbId: 1396 }));
+    expect((init.headers as Headers).get("x-csrf-token")).toBe("csrf-token");
+  });
 });

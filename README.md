@@ -281,6 +281,16 @@ the app still boots without it, and `/tmdb` endpoints return a clear
   Responses are normalized to Pardeh DTOs with full `image.tmdb.org` poster,
   backdrop and still URLs. Persian (`fa-IR`) is requested first and English
   (`en-US`) is used automatically when no Persian translation exists.
+- **Live storefront**: the public homepage, browse, search and title detail pages
+  read live TMDB data through the backend proxy (`GET /tmdb/home`,
+  `GET /tmdb/discover`, `GET /tmdb/search`, `GET /tmdb/movies/:id`,
+  `GET /tmdb/tv/:id`, season details). If TMDB or the backend is unreachable the
+  storefront degrades gracefully to the local catalog and shows a clear notice.
+- **On-demand import**: when a visitor plays a live TMDB title, adds it to their
+  list, likes it or posts a review, the storefront calls the rate-limited
+  `POST /api/v1/tmdb/import` endpoint. The title is imported (published) into the
+  local database and the UI then uses the real database ids. Import is idempotent
+  via the deterministic slug, so repeated actions never duplicate records.
 - **Admin discovery UI**: `/admin/tmdb` lets an admin browse/search TMDB content
   and import a movie or series (with selectable seasons) into the local catalog.
 - **Idempotent import**: `POST /api/v1/admin/tmdb/import` maps TMDB data onto the
@@ -406,7 +416,7 @@ Selected endpoints:
 | Engagement | watchlist, watch progress, reactions, reviews |
 | Playback | `POST /playback/start`, `POST /playback/:episodeId/start`, `PATCH /playback/:sessionId/progress`, `POST /playback/:sessionId/end`, `GET /playback/sessions/:sessionId`, `GET /watch-progress` |
 | Subscriptions | `GET /plans`, checkout, mock payment confirmation |
-| TMDB (proxy) | `GET /tmdb/movies/popular`, `GET /tmdb/tv/popular`, `GET /tmdb/trending`, `GET /tmdb/genres`, `GET /tmdb/search`, `GET /tmdb/movies/:id`, `GET /tmdb/tv/:id`, `GET /tmdb/tv/:id/seasons/:seasonNumber`, `GET /tmdb/tv/:id/seasons/:seasonNumber/episodes/:episodeNumber` |
+| TMDB (proxy) | `GET /tmdb/home`, `GET /tmdb/discover`, `GET /tmdb/movies/popular`, `GET /tmdb/tv/popular`, `GET /tmdb/trending`, `GET /tmdb/genres`, `GET /tmdb/search`, `GET /tmdb/movies/:id`, `GET /tmdb/tv/:id`, `GET /tmdb/tv/:id/seasons/:seasonNumber`, `GET /tmdb/tv/:id/seasons/:seasonNumber/episodes/:episodeNumber`, `POST /tmdb/import` |
 | Admin TMDB | `POST /admin/tmdb/import` |
 | Admin | `/admin/titles`, `/admin/series`, `/admin/categories`, `/admin/genres`, `/admin/collections`, `/admin/people`, `/admin/users`, `/admin/subscriptions`, `/admin/reviews`, `/admin/notifications`, `/admin/analytics/*`, `/admin/settings` |
 

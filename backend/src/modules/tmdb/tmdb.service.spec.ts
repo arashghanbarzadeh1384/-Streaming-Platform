@@ -73,8 +73,8 @@ describe('TmdbService', () => {
   it('maps series genre requests to the TV endpoint', async () => {
     const { service, client } = createService(() => ({ genres: [{ id: 18, name: 'Drama' }] }));
     const genres = await service.genres('series');
-    expect(client.get).toHaveBeenCalledWith('/genre/tv/list');
-    expect(genres).toEqual([{ id: 18, name: 'Drama' }]);
+    expect(client.get).toHaveBeenCalledWith('/genre/tv/list', {}, { language: 'en-US' });
+    expect(genres).toEqual([{ id: 18, name: 'درام' }]);
   });
 
   it('falls back to English when no Persian translation exists', async () => {
@@ -130,5 +130,73 @@ describe('TmdbService', () => {
     const season = await service.seasonDetails(1396, 1);
     expect(client.get).toHaveBeenCalledTimes(2);
     expect(season.overview).toBe('English season overview');
+  });
+
+  it('builds discover queries for movies and series with filters and sorting', async () => {
+    const { service, client } = createService(() => ({
+      page: 1,
+      total_pages: 2,
+      total_results: 40,
+      results: [{ id: 1, title: 'Movie', poster_path: '/p.jpg' }],
+    }));
+
+    await service.discover({ type: 'movie', genre: 28, year: 2024, minRating: 7.5, sort: 'rating', page: 2 });
+    expect(client.get).toHaveBeenCalledWith('/discover/movie', {
+      page: 2,
+      include_adult: false,
+      with_genres: 28,
+      'vote_average.gte': 7.5,
+      region: 'IR',
+      primary_release_year: 2024,
+      sort_by: 'vote_average.desc',
+      'vote_count.gte': 200,
+    });
+
+    await service.discover({ type: 'series', genre: 18, sort: 'newest', page: 1 });
+    expect(client.get).toHaveBeenLastCalledWith('/discover/tv', {
+      page: 1,
+      include_adult: false,
+      with_genres: 18,
+      sort_by: 'first_air_date.desc',
+    });
+  });
+
+  it('returns top rated and upcoming lists', async () => {
+    const { service, client } = createService(() => ({
+      page: 1,
+      total_pages: 1,
+      total_results: 1,
+      results: [{ id: 2, title: 'Top', poster_path: '/p.jpg' }],
+    }));
+
+    await service.topRatedMovies({ page: 1 });
+    expect(client.get).toHaveBeenCalledWith('/movie/top_rated', { page: 1, region: 'IR' });
+
+    await service.topRatedTv({ page: 1 });
+    expect(client.get).toHaveBeenCalledWith('/tv/top_rated', { page: 1 });
+
+    await service.upcomingMovies({ page: 1 });
+    expect(client.get).toHaveBeenCalledWith('/movie/upcoming', { page: 1, region: 'IR' });
+  });
+
+  it('assembles the storefront home bundle from live TMDB sections', async () => {
+    const { service, client } = createService((path) => {
+      if (path.startsWith('/genre/')) return { genres: [{ id: 28, name: 'Action' }] };
+      if (path === '/trending/all/week') {
+        return { page: 1, total_pages: 1, total_results: 1, results: [{ id: 5, media_type: 'movie', title: 'Trending' }] };
+      }
+      return { page: 1, total_pages: 1, total_results: 1, results: [{ id: 6, title: 'Item', poster_path: '/p.jpg' }] };
+    });
+
+    const home = await service.home();
+
+    expect(home.trending.items[0].title).toBe('Trending');
+    expect(home.popularMovies.items).toHaveLength(1);
+    expect(home.popularTv.items).toHaveLength(1);
+    expect(home.topRatedMovies.items).toHaveLength(1);
+    expect(home.topRatedTv.items).toHaveLength(1);
+    expect(home.upcomingMovies.items).toHaveLength(1);
+    expect(home.genres.movie).toEqual([{ id: 28, name: 'اکشن' }]);
+    expect(client.get).toHaveBeenCalledTimes(8);
   });
 });

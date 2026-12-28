@@ -44,3 +44,24 @@ export const tmdbImportSchema = z.object({
 });
 
 export type TmdbImportInput = z.infer<typeof tmdbImportSchema>;
+
+/** Storefront import: always publishes the imported title so it becomes playable. */
+export const tmdbStorefrontImportSchema = z.object({
+  mediaType: z.enum(['movie', 'series']),
+  tmdbId: z.coerce.number().int().positive(),
+  seasons: z.array(z.coerce.number().int().min(0).max(100)).max(30).optional(),
+  includeSpecials: z.boolean().optional().default(false),
+});
+
+export type TmdbStorefrontImportInput = z.infer<typeof tmdbStorefrontImportSchema>;
+
+export const tmdbDiscoverSchema = z.object({
+  type: z.enum(['movie', 'series']).optional().default('movie'),
+  genre: z.coerce.number().int().positive().optional(),
+  year: z.coerce.number().int().min(1900).max(2100).optional(),
+  minRating: z.coerce.number().min(0).max(10).optional(),
+  sort: z.enum(['popular', 'rating', 'newest', 'title']).optional().default('popular'),
+  page: z.coerce.number().int().min(1).max(500).optional().default(1),
+});
+
+export type TmdbDiscoverInput = z.infer<typeof tmdbDiscoverSchema>;

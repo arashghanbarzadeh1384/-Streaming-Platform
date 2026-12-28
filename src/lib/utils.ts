@@ -30,3 +30,12 @@ export function createId(prefix: string) {
 export function uniqueBy<T>(items: T[], key: (item: T) => string) {
   return Array.from(new Map(items.map((item) => [key(item), item])).values());
 }
+
+/**
+ * True when an image source points to an absolute remote URL (for example a
+ * TMDB poster/backdrop). Remote artwork is loaded directly by the browser
+ * instead of through the Next.js image optimizer.
+ */
+export function isRemoteImage(src: string): boolean {
+  return /^https?:\/\//i.test(src);
+}

@@ -1,25 +1,49 @@
-import { Controller, Get, Param, Query } from '@nestjs/common';
+import { Body, Controller, Get, Param, Post, Query } from '@nestjs/common';
 import { Throttle } from '@nestjs/throttler';
 import { Can } from '@nestjs/authorization';
 import { Public } from '../../common/decorators.js';
 import { ZodValidationPipe } from '../../common/zod-validation.pipe.js';
 import {
+  tmdbDiscoverSchema,
   tmdbEpisodeParamsSchema,
   tmdbGenresSchema,
   tmdbIdParamsSchema,
   tmdbPageSchema,
   tmdbSearchSchema,
   tmdbSeasonParamsSchema,
+  tmdbStorefrontImportSchema,
   tmdbTrendingSchema,
+  type TmdbDiscoverInput,
+  type TmdbStorefrontImportInput,
 } from './tmdb.schemas.js';
 import { TmdbService } from './tmdb.service.js';
+import { TmdbImportService } from './tmdb-import.service.js';
 
 @Public()
 @Can.Anyone()
 @Throttle({ default: { limit: 60, ttl: 60_000 } })
 @Controller('tmdb')
 export class TmdbController {
-  constructor(private readonly tmdb: TmdbService) {}
+  constructor(
+    private readonly tmdb: TmdbService,
+    private readonly importer: TmdbImportService,
+  ) {}
+
+  @Get('home')
+  home() {
+    return this.tmdb.home();
+  }
+
+  @Get('discover')
+  discover(@Query(new ZodValidationPipe(tmdbDiscoverSchema)) query: TmdbDiscoverInput) {
+    return this.tmdb.discover(query);
+  }
+
+  @Post('import')
+  @Throttle({ default: { limit: 20, ttl: 60_000 } })
+  importToLibrary(@Body(new ZodValidationPipe(tmdbStorefrontImportSchema)) body: TmdbStorefrontImportInput) {
+    return this.importer.importTitle({ ...body, publish: true });
+  }
 
   @Get('movies/popular')
   popularMovies(@Query(new ZodValidationPipe(tmdbPageSchema)) query: { page: number }) {

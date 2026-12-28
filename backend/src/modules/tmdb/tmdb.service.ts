@@ -1,5 +1,6 @@
 import { Injectable } from '@nestjs/common';
 import { TmdbClient } from './tmdb.client.js';
+import type { TmdbDiscoverInput } from './tmdb.schemas.js';
 import {
   mapEpisodeDetails,
   mapGenreList,
@@ -11,6 +12,7 @@ import {
 import type {
   TmdbEpisodeDetails,
   TmdbGenre,
+  TmdbHomeSections,
   TmdbMediaType,
   TmdbPage,
   TmdbRawEpisode,
@@ -75,9 +77,100 @@ export class TmdbService {
     return this.mapMixedPage(raw);
   }
 
+  async topRatedMovies(input: { page?: number } = {}): Promise<TmdbPage<TmdbTitlePreview>> {
+    const page = clampPage(input.page);
+    const raw = await this.client.get<TmdbRawPage<TmdbRawListItem>>('/movie/top_rated', {
+      page,
+      region: this.client.defaultRegion,
+    });
+    return this.mapPage(raw, 'movie');
+  }
+
+  async topRatedTv(input: { page?: number } = {}): Promise<TmdbPage<TmdbTitlePreview>> {
+    const page = clampPage(input.page);
+    const raw = await this.client.get<TmdbRawPage<TmdbRawListItem>>('/tv/top_rated', { page });
+    return this.mapPage(raw, 'series');
+  }
+
+  async upcomingMovies(input: { page?: number } = {}): Promise<TmdbPage<TmdbTitlePreview>> {
+    const page = clampPage(input.page);
+    const raw = await this.client.get<TmdbRawPage<TmdbRawListItem>>('/movie/upcoming', {
+      page,
+      region: this.client.defaultRegion,
+    });
+    return this.mapPage(raw, 'movie');
+  }
+
+  async discover(input: TmdbDiscoverInput): Promise<TmdbPage<TmdbTitlePreview>> {
+    const page = clampPage(input.page);
+    const type = input.type ?? 'movie';
+    const sort = input.sort ?? 'popular';
+    const params: TmdbQueryParams = { page, include_adult: false };
+    if (input.genre) params.with_genres = input.genre;
+    if (input.minRating) params['vote_average.gte'] = input.minRating;
+
+    if (type === 'movie') {
+      params.region = this.client.defaultRegion;
+      if (input.year) params.primary_release_year = input.year;
+      params.sort_by =
+        sort === 'rating'
+          ? 'vote_average.desc'
+          : sort === 'newest'
+            ? 'primary_release_date.desc'
+            : sort === 'title'
+              ? 'original_title.asc'
+              : 'popularity.desc';
+      if (sort === 'rating') params['vote_count.gte'] = 200;
+      const raw = await this.client.get<TmdbRawPage<TmdbRawListItem>>('/discover/movie', params);
+      return this.mapPage(raw, 'movie');
+    }
+
+    if (input.year) params.first_air_date_year = input.year;
+    params.sort_by =
+      sort === 'rating'
+        ? 'vote_average.desc'
+        : sort === 'newest'
+          ? 'first_air_date.desc'
+          : sort === 'title'
+            ? 'name.asc'
+            : 'popularity.desc';
+    if (sort === 'rating') params['vote_count.gte'] = 100;
+    const raw = await this.client.get<TmdbRawPage<TmdbRawListItem>>('/discover/tv', params);
+    return this.mapPage(raw, 'series');
+  }
+
+  async home(): Promise<TmdbHomeSections> {
+    const [trending, popularMovies, popularTv, topRatedMovies, topRatedTv, upcomingMovies, movieGenres, tvGenres] =
+      await Promise.all([
+        this.trending({ window: 'week', mediaType: 'all', page: 1 }),
+        this.popularMovies({ page: 1 }),
+        this.popularTv({ page: 1 }),
+        this.topRatedMovies({ page: 1 }),
+        this.topRatedTv({ page: 1 }),
+        this.upcomingMovies({ page: 1 }),
+        this.genres('movie'),
+        this.genres('tv'),
+      ]);
+    return {
+      trending,
+      popularMovies,
+      popularTv,
+      topRatedMovies,
+      topRatedTv,
+      upcomingMovies,
+      genres: { movie: movieGenres, tv: tvGenres },
+    };
+  }
+
   async genres(mediaType: 'movie' | 'tv' | 'series' = 'movie'): Promise<TmdbGenre[]> {
     const rawType = mediaType === 'series' ? 'tv' : mediaType;
-    const raw = await this.client.get<TmdbRawGenreList>(`/genre/${rawType}/list`);
+    // TMDB returns null genre names for `fa-IR`, so request the fallback
+    // language to get real names, then translate them in `mapGenreList`.
+    const raw = await this.client.get<TmdbRawGenreList>(
+      `/genre/${rawType}/list`,
+      {},
+      { language: this.client.fallbackLanguageCode },
+    );
     return mapGenreList(raw.genres ?? []);
   }
 

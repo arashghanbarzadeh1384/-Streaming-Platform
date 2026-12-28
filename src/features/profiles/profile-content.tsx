@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import { ContentImage as Image } from "@/components/shared/content-image";
 import Link from "next/link";
 import { Clock3, Edit3, Play, Plus, Settings2, Trash2, UserRound } from "lucide-react";
 import { toast } from "sonner";

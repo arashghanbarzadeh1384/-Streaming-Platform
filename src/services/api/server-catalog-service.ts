@@ -1,6 +1,8 @@
 import "server-only";
 import { serverApiFetch } from "@/lib/api/server";
+import { mapTmdbDetails, parseTmdbSlug } from "@/features/catalog/tmdb-mapper";
 import { mockCatalogService } from "@/services/mock/catalog-service";
+import type { TmdbTitleDetails } from "@/services/interfaces/tmdb-service";
 import type { Title } from "@/types";
 
 /**
@@ -16,6 +18,18 @@ export async function getTitleBySlugServer(slug: string): Promise<Title | null> 
     if (title) return title;
   } catch {
     // API unavailable — fall through to bundled demo data.
+  }
+  const parsed = parseTmdbSlug(slug);
+  if (parsed) {
+    try {
+      const details = await serverApiFetch<TmdbTitleDetails>(
+        parsed.mediaType === "movie" ? `/tmdb/movies/${parsed.tmdbId}` : `/tmdb/tv/${parsed.tmdbId}`,
+        { timeoutMs: 4000 },
+      );
+      if (details) return mapTmdbDetails(details);
+    } catch {
+      // TMDB unavailable — fall through to demo lookup.
+    }
   }
   return mockCatalogService.getTitleBySlug(slug);
 }
